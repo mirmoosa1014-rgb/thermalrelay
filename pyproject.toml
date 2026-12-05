@@ -1,0 +1,8 @@
+[project]
+name = "thermalrelay"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Synthetic thermal-response learning and deadline scheduling laboratory"
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
