@@ -29,4 +29,8 @@ for i,f in enumerate(b['summary']):
 axes[1,1].axhline(0,color='#7a6556',ls='--');axes[1,1].set(xticks=range(4),xticklabels=['Clustered','Hot room','Poor cooling','Overload'],title='D · Paired deadline cost of learned control',ylabel='Learned − thermostat (percentage points)')
 fig.suptitle('THERMALRELAY · Held-out synthetic experiments\n24 seeds per family · identical traces across policies · no physical hardware',fontsize=16)
 for ax in axes.flat:ax.grid(alpha=.15);ax.set_axisbelow(True)
-for suffix in ['png','svg']:fig.savefig(ROOT/f'docs/images/evaluation.{suffix}',dpi=170,metadata={'Creator':'ThermalRelay'} if suffix=='svg' else None)
+for suffix in ['png','svg']:fig.savefig(ROOT/f'docs/images/evaluation.{suffix}',dpi=170,metadata={'Creator':'ThermalRelay','Date':None} if suffix=='svg' else None)
+
+# Normalize generated SVG whitespace so repeated exports produce reviewable diffs.
+svg=ROOT/'docs/images/evaluation.svg'
+svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
