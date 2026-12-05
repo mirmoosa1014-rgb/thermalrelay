@@ -2,7 +2,8 @@ import json,threading,unittest,urllib.request,urllib.error
 from pathlib import Path
 from thermalrelay.server import create_server
 from thermalrelay.model import load
-from thermalrelay.simulation import compare
+from thermalrelay.simulation import compare,make_trace
+from dataclasses import replace
 ROOT=Path(__file__).resolve().parents[1]
 class Artifacts(unittest.TestCase):
     def test_saved_replay_reproduces(self):
@@ -16,6 +17,12 @@ class Artifacts(unittest.TestCase):
                         for field in expected:self.assertAlmostEqual(expected[field],observed[field],places=8)
                 elif isinstance(value,(int,float)):self.assertAlmostEqual(value,actual['results'][policy][key],places=8)
                 else:self.assertEqual(value,actual['results'][policy][key])
+    def test_hash_ignores_subprecision_noise(self):
+        trace=make_trace(3014,'overload')
+        changed=replace(trace,noise=tuple(round(v,12) for v in trace.noise))
+        self.assertEqual(trace.digest,changed.digest)
+        changed=replace(trace,noise=(trace.noise[0]+0.01,)+trace.noise[1:])
+        self.assertNotEqual(trace.digest,changed.digest)
     def test_split_and_pairing(self):
         report=json.loads((ROOT/'results/benchmark.json').read_text())
         self.assertFalse(set(report['train_seeds'])&set(report['test_seeds']))

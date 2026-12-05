@@ -197,7 +197,7 @@
     {
       "family": "clustered",
       "seed": 3001,
-      "trace_hash": "8fd0053cf3841f5e1278248fae35b4a0dbcea11b8048adf78a73770f18edb3b9",
+      "trace_hash": "e776852bd5d943cd32ea0248bfc5f491c460058618a1a48ea7842812dc4ec3b4",
       "policy": "fixed",
       "jobs": 65,
       "completed": 65,
@@ -215,7 +215,7 @@
     {
       "family": "clustered",
       "seed": 3001,
-      "trace_hash": "8fd0053cf3841f5e1278248fae35b4a0dbcea11b8048adf78a73770f18edb3b9",
+      "trace_hash": "e776852bd5d943cd32ea0248bfc5f491c460058618a1a48ea7842812dc4ec3b4",
       "policy": "thermostat",
       "jobs": 65,
       "completed": 65,
@@ -233,7 +233,7 @@
     {
       "family": "clustered",
       "seed": 3001,
-      "trace_hash": "8fd0053cf3841f5e1278248fae35b4a0dbcea11b8048adf78a73770f18edb3b9",
+      "trace_hash": "e776852bd5d943cd32ea0248bfc5f491c460058618a1a48ea7842812dc4ec3b4",
       "policy": "learned",
       "jobs": 65,
       "completed": 65,
@@ -251,7 +251,7 @@
     {
       "family": "clustered",
       "seed": 3002,
-      "trace_hash": "5523e28a15e975b1fb578398f530de0ea913b926d75a13312129852c320b3749",
+      "trace_hash": "6e8e05abc21898d6cecd41fac5dba35e97cba079d0d4bdf110ed5e8a42dc095d",
       "policy": "fixed",
       "jobs": 71,
       "completed": 71,
@@ -269,7 +269,7 @@
     {
       "family": "clustered",
       "seed": 3002,
-      "trace_hash": "5523e28a15e975b1fb578398f530de0ea913b926d75a13312129852c320b3749",
+      "trace_hash": "6e8e05abc21898d6cecd41fac5dba35e97cba079d0d4bdf110ed5e8a42dc095d",
       "policy": "thermostat",
       "jobs": 71,
       "completed": 71,
@@ -287,7 +287,7 @@
     {
       "family": "clustered",
       "seed": 3002,
-      "trace_hash": "5523e28a15e975b1fb578398f530de0ea913b926d75a13312129852c320b3749",
+      "trace_hash": "6e8e05abc21898d6cecd41fac5dba35e97cba079d0d4bdf110ed5e8a42dc095d",
       "policy": "learned",
       "jobs": 71,
       "completed": 71,
@@ -305,7 +305,7 @@
     {
       "family": "clustered",
       "seed": 3003,
-      "trace_hash": "8986be86350219a0cec1cdb7fdc1e0ee2c46599872989d5ef6d2b275325c5a55",
+      "trace_hash": "52569d964e21b73c06cabe52c555d9059de15f2db4acc231f5855ed8b97ff92b",
       "policy": "fixed",
       "jobs": 67,
       "completed": 67,
@@ -323,7 +323,7 @@
     {
       "family": "clustered",
       "seed": 3003,
-      "trace_hash": "8986be86350219a0cec1cdb7fdc1e0ee2c46599872989d5ef6d2b275325c5a55",
+      "trace_hash": "52569d964e21b73c06cabe52c555d9059de15f2db4acc231f5855ed8b97ff92b",
       "policy": "thermostat",
       "jobs": 67,
       "completed": 67,
@@ -341,7 +341,7 @@
     {
       "family": "clustered",
       "seed": 3003,
-      "trace_hash": "8986be86350219a0cec1cdb7fdc1e0ee2c46599872989d5ef6d2b275325c5a55",
+      "trace_hash": "52569d964e21b73c06cabe52c555d9059de15f2db4acc231f5855ed8b97ff92b",
       "policy": "learned",
       "jobs": 67,
       "completed": 67,
@@ -359,7 +359,7 @@
     {
       "family": "clustered",
       "seed": 3004,
-      "trace_hash": "5e47a907d87cf493176fc81e970179741644a67bb233fd1ee709cbe32866631d",
+      "trace_hash": "8abfb05c0001ccd61fb1f3d369526ea7ebb6c2767532144a4b649798860af16b",
       "policy": "fixed",
       "jobs": 65,
       "completed": 65,
@@ -377,7 +377,7 @@
     {
       "family": "clustered",
       "seed": 3004,
-      "trace_hash": "5e47a907d87cf493176fc81e970179741644a67bb233fd1ee709cbe32866631d",
+      "trace_hash": "8abfb05c0001ccd61fb1f3d369526ea7ebb6c2767532144a4b649798860af16b",
       "policy": "thermostat",
       "jobs": 65,
       "completed": 65,
@@ -395,7 +395,7 @@
     {
       "family": "clustered",
       "seed": 3004,
-      "trace_hash": "5e47a907d87cf493176fc81e970179741644a67bb233fd1ee709cbe32866631d",
+      "trace_hash": "8abfb05c0001ccd61fb1f3d369526ea7ebb6c2767532144a4b649798860af16b",
       "policy": "learned",
       "jobs": 65,
       "completed": 65,
@@ -413,7 +413,7 @@
     {
       "family": "clustered",
       "seed": 3005,
-      "trace_hash": "b0b8fcc8efb5fd1fb8c3081e24499f532d4e4fa928267ae8b48f6bb3f7d55010",
+      "trace_hash": "aa8e4fb15496a4ea297fafedd8a0d9e181e89a065886e14ad3241773acefc531",
       "policy": "fixed",
       "jobs": 64,
       "completed": 64,
@@ -431,7 +431,7 @@
     {
       "family": "clustered",
       "seed": 3005,
-      "trace_hash": "b0b8fcc8efb5fd1fb8c3081e24499f532d4e4fa928267ae8b48f6bb3f7d55010",
+      "trace_hash": "aa8e4fb15496a4ea297fafedd8a0d9e181e89a065886e14ad3241773acefc531",
       "policy": "thermostat",
       "jobs": 64,
       "completed": 64,
@@ -449,7 +449,7 @@
     {
       "family": "clustered",
       "seed": 3005,
-      "trace_hash": "b0b8fcc8efb5fd1fb8c3081e24499f532d4e4fa928267ae8b48f6bb3f7d55010",
+      "trace_hash": "aa8e4fb15496a4ea297fafedd8a0d9e181e89a065886e14ad3241773acefc531",
       "policy": "learned",
       "jobs": 64,
       "completed": 64,
@@ -467,7 +467,7 @@
     {
       "family": "clustered",
       "seed": 3006,
-      "trace_hash": "887993b47aa8ba7c949108c8104a33d17aa0bcd913b63bc2d126c5702a305090",
+      "trace_hash": "4c029d24c70f3ee66b7ac70061936e5c32432b06285e18c314b34f2256e277d0",
       "policy": "fixed",
       "jobs": 67,
       "completed": 67,
@@ -485,7 +485,7 @@
     {
       "family": "clustered",
       "seed": 3006,
-      "trace_hash": "887993b47aa8ba7c949108c8104a33d17aa0bcd913b63bc2d126c5702a305090",
+      "trace_hash": "4c029d24c70f3ee66b7ac70061936e5c32432b06285e18c314b34f2256e277d0",
       "policy": "thermostat",
       "jobs": 67,
       "completed": 67,
@@ -503,7 +503,7 @@
     {
       "family": "clustered",
       "seed": 3006,
-      "trace_hash": "887993b47aa8ba7c949108c8104a33d17aa0bcd913b63bc2d126c5702a305090",
+      "trace_hash": "4c029d24c70f3ee66b7ac70061936e5c32432b06285e18c314b34f2256e277d0",
       "policy": "learned",
       "jobs": 67,
       "completed": 67,
@@ -521,7 +521,7 @@
     {
       "family": "clustered",
       "seed": 3007,
-      "trace_hash": "99be89ab39a863ebb28866a74c334a697956d41f2f633288fd4dd4dcd38a8d97",
+      "trace_hash": "cc3ea7bace6175d95e93628e68c2554abbb215ed96ca571965c9c15ed81987b0",
       "policy": "fixed",
       "jobs": 68,
       "completed": 68,
@@ -539,7 +539,7 @@
     {
       "family": "clustered",
       "seed": 3007,
-      "trace_hash": "99be89ab39a863ebb28866a74c334a697956d41f2f633288fd4dd4dcd38a8d97",
+      "trace_hash": "cc3ea7bace6175d95e93628e68c2554abbb215ed96ca571965c9c15ed81987b0",
       "policy": "thermostat",
       "jobs": 68,
       "completed": 68,
@@ -557,7 +557,7 @@
     {
       "family": "clustered",
       "seed": 3007,
-      "trace_hash": "99be89ab39a863ebb28866a74c334a697956d41f2f633288fd4dd4dcd38a8d97",
+      "trace_hash": "cc3ea7bace6175d95e93628e68c2554abbb215ed96ca571965c9c15ed81987b0",
       "policy": "learned",
       "jobs": 68,
       "completed": 68,
@@ -575,7 +575,7 @@
     {
       "family": "clustered",
       "seed": 3008,
-      "trace_hash": "3bf57c44cafc46e6cda4b8837438f9c9070c873bf0e0ac4f0a12ff8b8af5604b",
+      "trace_hash": "a35df14b5307171c46553a6db379a533f053cf064c18ea5748529b1096d15bf3",
       "policy": "fixed",
       "jobs": 72,
       "completed": 72,
@@ -593,7 +593,7 @@
     {
       "family": "clustered",
       "seed": 3008,
-      "trace_hash": "3bf57c44cafc46e6cda4b8837438f9c9070c873bf0e0ac4f0a12ff8b8af5604b",
+      "trace_hash": "a35df14b5307171c46553a6db379a533f053cf064c18ea5748529b1096d15bf3",
       "policy": "thermostat",
       "jobs": 72,
       "completed": 72,
@@ -611,7 +611,7 @@
     {
       "family": "clustered",
       "seed": 3008,
-      "trace_hash": "3bf57c44cafc46e6cda4b8837438f9c9070c873bf0e0ac4f0a12ff8b8af5604b",
+      "trace_hash": "a35df14b5307171c46553a6db379a533f053cf064c18ea5748529b1096d15bf3",
       "policy": "learned",
       "jobs": 72,
       "completed": 72,
@@ -629,7 +629,7 @@
     {
       "family": "clustered",
       "seed": 3009,
-      "trace_hash": "89e256223a0a27b2ff4ce03a445dd61f5d95114ee37c8558b1aaad3e6b5d7fed",
+      "trace_hash": "8363ea630eb37b4db8efbf8275b8bf7d83e71f7ecc68a2fc56f22fdfc623cd83",
       "policy": "fixed",
       "jobs": 68,
       "completed": 68,
@@ -647,7 +647,7 @@
     {
       "family": "clustered",
       "seed": 3009,
-      "trace_hash": "89e256223a0a27b2ff4ce03a445dd61f5d95114ee37c8558b1aaad3e6b5d7fed",
+      "trace_hash": "8363ea630eb37b4db8efbf8275b8bf7d83e71f7ecc68a2fc56f22fdfc623cd83",
       "policy": "thermostat",
       "jobs": 68,
       "completed": 68,
@@ -665,7 +665,7 @@
     {
       "family": "clustered",
       "seed": 3009,
-      "trace_hash": "89e256223a0a27b2ff4ce03a445dd61f5d95114ee37c8558b1aaad3e6b5d7fed",
+      "trace_hash": "8363ea630eb37b4db8efbf8275b8bf7d83e71f7ecc68a2fc56f22fdfc623cd83",
       "policy": "learned",
       "jobs": 68,
       "completed": 68,
@@ -683,7 +683,7 @@
     {
       "family": "clustered",
       "seed": 3010,
-      "trace_hash": "2d4cd4a1c8576624974a24677770c3e48cdd8c8ad1c104572e816fc27754167c",
+      "trace_hash": "ea91d002faad63e58fdfd86e4dabd0ab4db5300a34ceb97a3df425c1f3f224b8",
       "policy": "fixed",
       "jobs": 71,
       "completed": 71,
@@ -701,7 +701,7 @@
     {
       "family": "clustered",
       "seed": 3010,
-      "trace_hash": "2d4cd4a1c8576624974a24677770c3e48cdd8c8ad1c104572e816fc27754167c",
+      "trace_hash": "ea91d002faad63e58fdfd86e4dabd0ab4db5300a34ceb97a3df425c1f3f224b8",
       "policy": "thermostat",
       "jobs": 71,
       "completed": 71,
@@ -719,7 +719,7 @@
     {
       "family": "clustered",
       "seed": 3010,
-      "trace_hash": "2d4cd4a1c8576624974a24677770c3e48cdd8c8ad1c104572e816fc27754167c",
+      "trace_hash": "ea91d002faad63e58fdfd86e4dabd0ab4db5300a34ceb97a3df425c1f3f224b8",
       "policy": "learned",
       "jobs": 71,
       "completed": 71,
@@ -737,7 +737,7 @@
     {
       "family": "clustered",
       "seed": 3011,
-      "trace_hash": "927351415ea018800f7c63791c2ed6384cc3757eed5ab275c72748b7780ccc11",
+      "trace_hash": "47558e2f244f803338c6967fffbb05126db3154f3edc77bee5dc4fce3f2e13f6",
       "policy": "fixed",
       "jobs": 68,
       "completed": 68,
@@ -755,7 +755,7 @@
     {
       "family": "clustered",
       "seed": 3011,
-      "trace_hash": "927351415ea018800f7c63791c2ed6384cc3757eed5ab275c72748b7780ccc11",
+      "trace_hash": "47558e2f244f803338c6967fffbb05126db3154f3edc77bee5dc4fce3f2e13f6",
       "policy": "thermostat",
       "jobs": 68,
       "completed": 68,
@@ -773,7 +773,7 @@
     {
       "family": "clustered",
       "seed": 3011,
-      "trace_hash": "927351415ea018800f7c63791c2ed6384cc3757eed5ab275c72748b7780ccc11",
+      "trace_hash": "47558e2f244f803338c6967fffbb05126db3154f3edc77bee5dc4fce3f2e13f6",
       "policy": "learned",
       "jobs": 68,
       "completed": 68,
@@ -791,7 +791,7 @@
     {
       "family": "clustered",
       "seed": 3012,
-      "trace_hash": "f8010ec7210584065e198bb82703033481c61b950caf4ee5174009c0b738b221",
+      "trace_hash": "81da582f52a2ac031a87358975fadd76d098e7b25798484eb8f4ca1b48ab4b75",
       "policy": "fixed",
       "jobs": 66,
       "completed": 66,
@@ -809,7 +809,7 @@
     {
       "family": "clustered",
       "seed": 3012,
-      "trace_hash": "f8010ec7210584065e198bb82703033481c61b950caf4ee5174009c0b738b221",
+      "trace_hash": "81da582f52a2ac031a87358975fadd76d098e7b25798484eb8f4ca1b48ab4b75",
       "policy": "thermostat",
       "jobs": 66,
       "completed": 66,
@@ -827,7 +827,7 @@
     {
       "family": "clustered",
       "seed": 3012,
-      "trace_hash": "f8010ec7210584065e198bb82703033481c61b950caf4ee5174009c0b738b221",
+      "trace_hash": "81da582f52a2ac031a87358975fadd76d098e7b25798484eb8f4ca1b48ab4b75",
       "policy": "learned",
       "jobs": 66,
       "completed": 66,
@@ -845,7 +845,7 @@
     {
       "family": "clustered",
       "seed": 3013,
-      "trace_hash": "540bc09a5719e578f92a8a14b0a95765da125953c17c2c74e6147d07f9899bec",
+      "trace_hash": "acac9816023bce11071f87a426cedaa6efb666aeface8e1fd179323713501e5f",
       "policy": "fixed",
       "jobs": 66,
       "completed": 66,
@@ -863,7 +863,7 @@
     {
       "family": "clustered",
       "seed": 3013,
-      "trace_hash": "540bc09a5719e578f92a8a14b0a95765da125953c17c2c74e6147d07f9899bec",
+      "trace_hash": "acac9816023bce11071f87a426cedaa6efb666aeface8e1fd179323713501e5f",
       "policy": "thermostat",
       "jobs": 66,
       "completed": 66,
@@ -881,7 +881,7 @@
     {
       "family": "clustered",
       "seed": 3013,
-      "trace_hash": "540bc09a5719e578f92a8a14b0a95765da125953c17c2c74e6147d07f9899bec",
+      "trace_hash": "acac9816023bce11071f87a426cedaa6efb666aeface8e1fd179323713501e5f",
       "policy": "learned",
       "jobs": 66,
       "completed": 66,
@@ -899,7 +899,7 @@
     {
       "family": "clustered",
       "seed": 3014,
-      "trace_hash": "aaa8cb7363dd4d89d46d736e97d30b5971df4b1e98de2f426ebb7bb4ef716909",
+      "trace_hash": "253d45059eefe27eb3283865d2594ad8479192555abd15911ac5a60727e6face",
       "policy": "fixed",
       "jobs": 70,
       "completed": 70,
@@ -917,7 +917,7 @@
     {
       "family": "clustered",
       "seed": 3014,
-      "trace_hash": "aaa8cb7363dd4d89d46d736e97d30b5971df4b1e98de2f426ebb7bb4ef716909",
+      "trace_hash": "253d45059eefe27eb3283865d2594ad8479192555abd15911ac5a60727e6face",
       "policy": "thermostat",
       "jobs": 70,
       "completed": 70,
@@ -935,7 +935,7 @@
     {
       "family": "clustered",
       "seed": 3014,
-      "trace_hash": "aaa8cb7363dd4d89d46d736e97d30b5971df4b1e98de2f426ebb7bb4ef716909",
+      "trace_hash": "253d45059eefe27eb3283865d2594ad8479192555abd15911ac5a60727e6face",
       "policy": "learned",
       "jobs": 70,
       "completed": 70,
@@ -953,7 +953,7 @@
     {
       "family": "clustered",
       "seed": 3015,
-      "trace_hash": "8bd5a41927c2141229ed6147a3a8b30900ee9def7a140bc7c1186b668f0a51f3",
+      "trace_hash": "3a60633ad98cffdcb586d761e3b3bf4d6c9e3f94ec81011aafdb488092203d0f",
       "policy": "fixed",
       "jobs": 71,
       "completed": 71,
@@ -971,7 +971,7 @@
     {
       "family": "clustered",
       "seed": 3015,
-      "trace_hash": "8bd5a41927c2141229ed6147a3a8b30900ee9def7a140bc7c1186b668f0a51f3",
+      "trace_hash": "3a60633ad98cffdcb586d761e3b3bf4d6c9e3f94ec81011aafdb488092203d0f",
       "policy": "thermostat",
       "jobs": 71,
       "completed": 71,
@@ -989,7 +989,7 @@
     {
       "family": "clustered",
       "seed": 3015,
-      "trace_hash": "8bd5a41927c2141229ed6147a3a8b30900ee9def7a140bc7c1186b668f0a51f3",
+      "trace_hash": "3a60633ad98cffdcb586d761e3b3bf4d6c9e3f94ec81011aafdb488092203d0f",
       "policy": "learned",
       "jobs": 71,
       "completed": 71,
@@ -1007,7 +1007,7 @@
     {
       "family": "clustered",
       "seed": 3016,
-      "trace_hash": "e745d442d93d5a57f949a8ec80784ee44b11356222a48ecdf169c8922134ba24",
+      "trace_hash": "46861db3a75a607f29ad7f6f0979f6546db1912f0879d518749765ca6d709cdb",
       "policy": "fixed",
       "jobs": 67,
       "completed": 67,
@@ -1025,7 +1025,7 @@
     {
       "family": "clustered",
       "seed": 3016,
-      "trace_hash": "e745d442d93d5a57f949a8ec80784ee44b11356222a48ecdf169c8922134ba24",
+      "trace_hash": "46861db3a75a607f29ad7f6f0979f6546db1912f0879d518749765ca6d709cdb",
       "policy": "thermostat",
       "jobs": 67,
       "completed": 67,
@@ -1043,7 +1043,7 @@
     {
       "family": "clustered",
       "seed": 3016,
-      "trace_hash": "e745d442d93d5a57f949a8ec80784ee44b11356222a48ecdf169c8922134ba24",
+      "trace_hash": "46861db3a75a607f29ad7f6f0979f6546db1912f0879d518749765ca6d709cdb",
       "policy": "learned",
       "jobs": 67,
       "completed": 67,
@@ -1061,7 +1061,7 @@
     {
       "family": "clustered",
       "seed": 3017,
-      "trace_hash": "c799ec1f088acfd6b7366d99dfd591e0acd0cd5c6f70ad0727d747d2acbdf8c5",
+      "trace_hash": "bf67d65fb002f2551a59b2954aa7c93e8279af513fb3eb32130d285041287e00",
       "policy": "fixed",
       "jobs": 69,
       "completed": 69,
@@ -1079,7 +1079,7 @@
     {
       "family": "clustered",
       "seed": 3017,
-      "trace_hash": "c799ec1f088acfd6b7366d99dfd591e0acd0cd5c6f70ad0727d747d2acbdf8c5",
+      "trace_hash": "bf67d65fb002f2551a59b2954aa7c93e8279af513fb3eb32130d285041287e00",
       "policy": "thermostat",
       "jobs": 69,
       "completed": 69,
@@ -1097,7 +1097,7 @@
     {
       "family": "clustered",
       "seed": 3017,
-      "trace_hash": "c799ec1f088acfd6b7366d99dfd591e0acd0cd5c6f70ad0727d747d2acbdf8c5",
+      "trace_hash": "bf67d65fb002f2551a59b2954aa7c93e8279af513fb3eb32130d285041287e00",
       "policy": "learned",
       "jobs": 69,
       "completed": 69,
@@ -1115,7 +1115,7 @@
     {
       "family": "clustered",
       "seed": 3018,
-      "trace_hash": "6e035a60567801cb81e7881775c2d21cf76faacc2908e253ad14b505614ecdb5",
+      "trace_hash": "350fae5657d7765e2e82ac55742c5f648777ed7765b471d0d59707b8b777e7eb",
       "policy": "fixed",
       "jobs": 71,
       "completed": 71,
@@ -1133,7 +1133,7 @@
     {
       "family": "clustered",
       "seed": 3018,
-      "trace_hash": "6e035a60567801cb81e7881775c2d21cf76faacc2908e253ad14b505614ecdb5",
+      "trace_hash": "350fae5657d7765e2e82ac55742c5f648777ed7765b471d0d59707b8b777e7eb",
       "policy": "thermostat",
       "jobs": 71,
       "completed": 71,
@@ -1151,7 +1151,7 @@
     {
       "family": "clustered",
       "seed": 3018,
-      "trace_hash": "6e035a60567801cb81e7881775c2d21cf76faacc2908e253ad14b505614ecdb5",
+      "trace_hash": "350fae5657d7765e2e82ac55742c5f648777ed7765b471d0d59707b8b777e7eb",
       "policy": "learned",
       "jobs": 71,
       "completed": 71,
@@ -1169,7 +1169,7 @@
     {
       "family": "clustered",
       "seed": 3019,
-      "trace_hash": "3a97e87dedbf3df7100ea9b4f32bf3d842f19f29947686720d3ee602ecba0201",
+      "trace_hash": "7b593b13180810660490b2c68f317b5c1d2e1c2122e93e0bd2dbe52fd954bbad",
       "policy": "fixed",
       "jobs": 63,
       "completed": 63,
@@ -1187,7 +1187,7 @@
     {
       "family": "clustered",
       "seed": 3019,
-      "trace_hash": "3a97e87dedbf3df7100ea9b4f32bf3d842f19f29947686720d3ee602ecba0201",
+      "trace_hash": "7b593b13180810660490b2c68f317b5c1d2e1c2122e93e0bd2dbe52fd954bbad",
       "policy": "thermostat",
       "jobs": 63,
       "completed": 63,
@@ -1205,7 +1205,7 @@
     {
       "family": "clustered",
       "seed": 3019,
-      "trace_hash": "3a97e87dedbf3df7100ea9b4f32bf3d842f19f29947686720d3ee602ecba0201",
+      "trace_hash": "7b593b13180810660490b2c68f317b5c1d2e1c2122e93e0bd2dbe52fd954bbad",
       "policy": "learned",
       "jobs": 63,
       "completed": 63,
@@ -1223,7 +1223,7 @@
     {
       "family": "clustered",
       "seed": 3020,
-      "trace_hash": "c592e97206591678d360b4ddc4a394a5366ac311fd225d8bd009a2800f51bf53",
+      "trace_hash": "b7e5fb744abf5e7158df84f0f8e5fd57c5b494460d511e5bafabed5c29c9efd0",
       "policy": "fixed",
       "jobs": 71,
       "completed": 71,
@@ -1241,7 +1241,7 @@
     {
       "family": "clustered",
       "seed": 3020,
-      "trace_hash": "c592e97206591678d360b4ddc4a394a5366ac311fd225d8bd009a2800f51bf53",
+      "trace_hash": "b7e5fb744abf5e7158df84f0f8e5fd57c5b494460d511e5bafabed5c29c9efd0",
       "policy": "thermostat",
       "jobs": 71,
       "completed": 71,
@@ -1259,7 +1259,7 @@
     {
       "family": "clustered",
       "seed": 3020,
-      "trace_hash": "c592e97206591678d360b4ddc4a394a5366ac311fd225d8bd009a2800f51bf53",
+      "trace_hash": "b7e5fb744abf5e7158df84f0f8e5fd57c5b494460d511e5bafabed5c29c9efd0",
       "policy": "learned",
       "jobs": 71,
       "completed": 71,
@@ -1277,7 +1277,7 @@
     {
       "family": "clustered",
       "seed": 3021,
-      "trace_hash": "7f260938249b840b037aa6c0c5e6057445ac0792d70aa93a167f916a8c3c78b8",
+      "trace_hash": "dcfc76f103d0ac90c610b174c19e3f4e99503f8a165c925674ece4ce1f119555",
       "policy": "fixed",
       "jobs": 71,
       "completed": 71,
@@ -1295,7 +1295,7 @@
     {
       "family": "clustered",
       "seed": 3021,
-      "trace_hash": "7f260938249b840b037aa6c0c5e6057445ac0792d70aa93a167f916a8c3c78b8",
+      "trace_hash": "dcfc76f103d0ac90c610b174c19e3f4e99503f8a165c925674ece4ce1f119555",
       "policy": "thermostat",
       "jobs": 71,
       "completed": 71,
@@ -1313,7 +1313,7 @@
     {
       "family": "clustered",
       "seed": 3021,
-      "trace_hash": "7f260938249b840b037aa6c0c5e6057445ac0792d70aa93a167f916a8c3c78b8",
+      "trace_hash": "dcfc76f103d0ac90c610b174c19e3f4e99503f8a165c925674ece4ce1f119555",
       "policy": "learned",
       "jobs": 71,
       "completed": 71,
@@ -1331,7 +1331,7 @@
     {
       "family": "clustered",
       "seed": 3022,
-      "trace_hash": "e0336b5ebee8af647084f47bf8b7c68c9914a88799d3fac220dafa6a7bd287b5",
+      "trace_hash": "ec271cb8ed80c117d5ab90a1cfee4e88be8cc24ec95b2cc29076e7a18585dd12",
       "policy": "fixed",
       "jobs": 65,
       "completed": 65,
@@ -1349,7 +1349,7 @@
     {
       "family": "clustered",
       "seed": 3022,
-      "trace_hash": "e0336b5ebee8af647084f47bf8b7c68c9914a88799d3fac220dafa6a7bd287b5",
+      "trace_hash": "ec271cb8ed80c117d5ab90a1cfee4e88be8cc24ec95b2cc29076e7a18585dd12",
       "policy": "thermostat",
       "jobs": 65,
       "completed": 65,
@@ -1367,7 +1367,7 @@
     {
       "family": "clustered",
       "seed": 3022,
-      "trace_hash": "e0336b5ebee8af647084f47bf8b7c68c9914a88799d3fac220dafa6a7bd287b5",
+      "trace_hash": "ec271cb8ed80c117d5ab90a1cfee4e88be8cc24ec95b2cc29076e7a18585dd12",
       "policy": "learned",
       "jobs": 65,
       "completed": 65,
@@ -1385,7 +1385,7 @@
     {
       "family": "clustered",
       "seed": 3023,
-      "trace_hash": "82d6c6d0042b9d378dd04bf24a487c966986549763efdf266f703abc67733580",
+      "trace_hash": "d2f33818750cc921265a46bf86f5b8c2c43dc8cac1ebe01102545644889954b9",
       "policy": "fixed",
       "jobs": 76,
       "completed": 76,
@@ -1403,7 +1403,7 @@
     {
       "family": "clustered",
       "seed": 3023,
-      "trace_hash": "82d6c6d0042b9d378dd04bf24a487c966986549763efdf266f703abc67733580",
+      "trace_hash": "d2f33818750cc921265a46bf86f5b8c2c43dc8cac1ebe01102545644889954b9",
       "policy": "thermostat",
       "jobs": 76,
       "completed": 76,
@@ -1421,7 +1421,7 @@
     {
       "family": "clustered",
       "seed": 3023,
-      "trace_hash": "82d6c6d0042b9d378dd04bf24a487c966986549763efdf266f703abc67733580",
+      "trace_hash": "d2f33818750cc921265a46bf86f5b8c2c43dc8cac1ebe01102545644889954b9",
       "policy": "learned",
       "jobs": 76,
       "completed": 76,
@@ -1439,7 +1439,7 @@
     {
       "family": "clustered",
       "seed": 3024,
-      "trace_hash": "f9f8a805d352cb5a5fef039875ac5b39b045d8980713c53f8b5ea041f47a1278",
+      "trace_hash": "1ae4d5edb40a52bc17d12ef88ec4cc2ca3089e5d1271987a1e3b2fdb057a01e5",
       "policy": "fixed",
       "jobs": 66,
       "completed": 66,
@@ -1457,7 +1457,7 @@
     {
       "family": "clustered",
       "seed": 3024,
-      "trace_hash": "f9f8a805d352cb5a5fef039875ac5b39b045d8980713c53f8b5ea041f47a1278",
+      "trace_hash": "1ae4d5edb40a52bc17d12ef88ec4cc2ca3089e5d1271987a1e3b2fdb057a01e5",
       "policy": "thermostat",
       "jobs": 66,
       "completed": 66,
@@ -1475,7 +1475,7 @@
     {
       "family": "clustered",
       "seed": 3024,
-      "trace_hash": "f9f8a805d352cb5a5fef039875ac5b39b045d8980713c53f8b5ea041f47a1278",
+      "trace_hash": "1ae4d5edb40a52bc17d12ef88ec4cc2ca3089e5d1271987a1e3b2fdb057a01e5",
       "policy": "learned",
       "jobs": 66,
       "completed": 66,
@@ -1493,7 +1493,7 @@
     {
       "family": "hot_room",
       "seed": 3001,
-      "trace_hash": "51bf38283bdf9c6aa3d273f2e624c0a5206734d6e059b643e894b830521f1f96",
+      "trace_hash": "1fb7bfb737a463dc43ca3e766a1804e6f544d2a5f2818509f28194e43c697aa8",
       "policy": "fixed",
       "jobs": 78,
       "completed": 78,
@@ -1511,7 +1511,7 @@
     {
       "family": "hot_room",
       "seed": 3001,
-      "trace_hash": "51bf38283bdf9c6aa3d273f2e624c0a5206734d6e059b643e894b830521f1f96",
+      "trace_hash": "1fb7bfb737a463dc43ca3e766a1804e6f544d2a5f2818509f28194e43c697aa8",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 78,
@@ -1529,7 +1529,7 @@
     {
       "family": "hot_room",
       "seed": 3001,
-      "trace_hash": "51bf38283bdf9c6aa3d273f2e624c0a5206734d6e059b643e894b830521f1f96",
+      "trace_hash": "1fb7bfb737a463dc43ca3e766a1804e6f544d2a5f2818509f28194e43c697aa8",
       "policy": "learned",
       "jobs": 78,
       "completed": 78,
@@ -1547,7 +1547,7 @@
     {
       "family": "hot_room",
       "seed": 3002,
-      "trace_hash": "752c424a881246beaf79c608bff23ef8e0a68d81ff57785adf8f3f1acb88a6c1",
+      "trace_hash": "92c420f15752bc0c8c758a00f7cff660517a94feb249e215f0697ae2c4d93bf1",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -1565,7 +1565,7 @@
     {
       "family": "hot_room",
       "seed": 3002,
-      "trace_hash": "752c424a881246beaf79c608bff23ef8e0a68d81ff57785adf8f3f1acb88a6c1",
+      "trace_hash": "92c420f15752bc0c8c758a00f7cff660517a94feb249e215f0697ae2c4d93bf1",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -1583,7 +1583,7 @@
     {
       "family": "hot_room",
       "seed": 3002,
-      "trace_hash": "752c424a881246beaf79c608bff23ef8e0a68d81ff57785adf8f3f1acb88a6c1",
+      "trace_hash": "92c420f15752bc0c8c758a00f7cff660517a94feb249e215f0697ae2c4d93bf1",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -1601,7 +1601,7 @@
     {
       "family": "hot_room",
       "seed": 3003,
-      "trace_hash": "195c865fc3fa26100215107d8c6df08657c66aaf2842c2b18d4775f3e2922ae4",
+      "trace_hash": "3307cf51a243e31c8fc734f18c269e52027d70f4a4047337f1fa8ed1aa11ced6",
       "policy": "fixed",
       "jobs": 85,
       "completed": 85,
@@ -1619,7 +1619,7 @@
     {
       "family": "hot_room",
       "seed": 3003,
-      "trace_hash": "195c865fc3fa26100215107d8c6df08657c66aaf2842c2b18d4775f3e2922ae4",
+      "trace_hash": "3307cf51a243e31c8fc734f18c269e52027d70f4a4047337f1fa8ed1aa11ced6",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 83,
@@ -1637,7 +1637,7 @@
     {
       "family": "hot_room",
       "seed": 3003,
-      "trace_hash": "195c865fc3fa26100215107d8c6df08657c66aaf2842c2b18d4775f3e2922ae4",
+      "trace_hash": "3307cf51a243e31c8fc734f18c269e52027d70f4a4047337f1fa8ed1aa11ced6",
       "policy": "learned",
       "jobs": 85,
       "completed": 85,
@@ -1655,7 +1655,7 @@
     {
       "family": "hot_room",
       "seed": 3004,
-      "trace_hash": "e98b00b033cff37eef28971e5087a3f72285263cf11e4f303335668234b8dfc1",
+      "trace_hash": "725bf4b45fa684bd0ff30503b5b517aae055d6c323dde1a48ed5d5bbf6b3b9f4",
       "policy": "fixed",
       "jobs": 78,
       "completed": 78,
@@ -1673,7 +1673,7 @@
     {
       "family": "hot_room",
       "seed": 3004,
-      "trace_hash": "e98b00b033cff37eef28971e5087a3f72285263cf11e4f303335668234b8dfc1",
+      "trace_hash": "725bf4b45fa684bd0ff30503b5b517aae055d6c323dde1a48ed5d5bbf6b3b9f4",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 78,
@@ -1691,7 +1691,7 @@
     {
       "family": "hot_room",
       "seed": 3004,
-      "trace_hash": "e98b00b033cff37eef28971e5087a3f72285263cf11e4f303335668234b8dfc1",
+      "trace_hash": "725bf4b45fa684bd0ff30503b5b517aae055d6c323dde1a48ed5d5bbf6b3b9f4",
       "policy": "learned",
       "jobs": 78,
       "completed": 78,
@@ -1709,7 +1709,7 @@
     {
       "family": "hot_room",
       "seed": 3005,
-      "trace_hash": "1c4bc481f63b86659809d55ff24f0948c99fdfb8758ea8729184b70cd00db173",
+      "trace_hash": "14e182d05e2846dde84834de36a51f3e9bab5385afc7f5463febe137fadb8373",
       "policy": "fixed",
       "jobs": 85,
       "completed": 85,
@@ -1727,7 +1727,7 @@
     {
       "family": "hot_room",
       "seed": 3005,
-      "trace_hash": "1c4bc481f63b86659809d55ff24f0948c99fdfb8758ea8729184b70cd00db173",
+      "trace_hash": "14e182d05e2846dde84834de36a51f3e9bab5385afc7f5463febe137fadb8373",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 84,
@@ -1745,7 +1745,7 @@
     {
       "family": "hot_room",
       "seed": 3005,
-      "trace_hash": "1c4bc481f63b86659809d55ff24f0948c99fdfb8758ea8729184b70cd00db173",
+      "trace_hash": "14e182d05e2846dde84834de36a51f3e9bab5385afc7f5463febe137fadb8373",
       "policy": "learned",
       "jobs": 85,
       "completed": 85,
@@ -1763,7 +1763,7 @@
     {
       "family": "hot_room",
       "seed": 3006,
-      "trace_hash": "55ecfcfa9aac571620bf19ccfb749539e5301a632382deac5fda9ff0167f5cb8",
+      "trace_hash": "a7edca1986cf60baab934067c91b16b4d1217a366246bdb4f922019bc6832945",
       "policy": "fixed",
       "jobs": 81,
       "completed": 81,
@@ -1781,7 +1781,7 @@
     {
       "family": "hot_room",
       "seed": 3006,
-      "trace_hash": "55ecfcfa9aac571620bf19ccfb749539e5301a632382deac5fda9ff0167f5cb8",
+      "trace_hash": "a7edca1986cf60baab934067c91b16b4d1217a366246bdb4f922019bc6832945",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 81,
@@ -1799,7 +1799,7 @@
     {
       "family": "hot_room",
       "seed": 3006,
-      "trace_hash": "55ecfcfa9aac571620bf19ccfb749539e5301a632382deac5fda9ff0167f5cb8",
+      "trace_hash": "a7edca1986cf60baab934067c91b16b4d1217a366246bdb4f922019bc6832945",
       "policy": "learned",
       "jobs": 81,
       "completed": 81,
@@ -1817,7 +1817,7 @@
     {
       "family": "hot_room",
       "seed": 3007,
-      "trace_hash": "214e6a0926be47c7d69f4da4ab7a9855a32b1fa0be15fad6dac38ae94fb331da",
+      "trace_hash": "debb28b15e11a09494bf30c9ca2b8a8bd0c2a4fbd65c4ad4f76ee69339dec401",
       "policy": "fixed",
       "jobs": 80,
       "completed": 80,
@@ -1835,7 +1835,7 @@
     {
       "family": "hot_room",
       "seed": 3007,
-      "trace_hash": "214e6a0926be47c7d69f4da4ab7a9855a32b1fa0be15fad6dac38ae94fb331da",
+      "trace_hash": "debb28b15e11a09494bf30c9ca2b8a8bd0c2a4fbd65c4ad4f76ee69339dec401",
       "policy": "thermostat",
       "jobs": 80,
       "completed": 80,
@@ -1853,7 +1853,7 @@
     {
       "family": "hot_room",
       "seed": 3007,
-      "trace_hash": "214e6a0926be47c7d69f4da4ab7a9855a32b1fa0be15fad6dac38ae94fb331da",
+      "trace_hash": "debb28b15e11a09494bf30c9ca2b8a8bd0c2a4fbd65c4ad4f76ee69339dec401",
       "policy": "learned",
       "jobs": 80,
       "completed": 80,
@@ -1871,7 +1871,7 @@
     {
       "family": "hot_room",
       "seed": 3008,
-      "trace_hash": "1ef08a00abe01d4f1732dfe71902627348cd5623d9aab114a2fad28a074f5bf2",
+      "trace_hash": "3de52f49e2850c751f425948c8e46e9e179be94640ee2d9a3fe0d0da12755826",
       "policy": "fixed",
       "jobs": 84,
       "completed": 84,
@@ -1889,7 +1889,7 @@
     {
       "family": "hot_room",
       "seed": 3008,
-      "trace_hash": "1ef08a00abe01d4f1732dfe71902627348cd5623d9aab114a2fad28a074f5bf2",
+      "trace_hash": "3de52f49e2850c751f425948c8e46e9e179be94640ee2d9a3fe0d0da12755826",
       "policy": "thermostat",
       "jobs": 84,
       "completed": 81,
@@ -1907,7 +1907,7 @@
     {
       "family": "hot_room",
       "seed": 3008,
-      "trace_hash": "1ef08a00abe01d4f1732dfe71902627348cd5623d9aab114a2fad28a074f5bf2",
+      "trace_hash": "3de52f49e2850c751f425948c8e46e9e179be94640ee2d9a3fe0d0da12755826",
       "policy": "learned",
       "jobs": 84,
       "completed": 84,
@@ -1925,7 +1925,7 @@
     {
       "family": "hot_room",
       "seed": 3009,
-      "trace_hash": "e843c6bfdc1c197700afe893a3c6c6d9a019a78f37102a3eb17e507bf1b8c703",
+      "trace_hash": "50fa60912c37a0e27ce9d6591674b14713b0601a10bfdb9049a888ed575d08e7",
       "policy": "fixed",
       "jobs": 76,
       "completed": 76,
@@ -1943,7 +1943,7 @@
     {
       "family": "hot_room",
       "seed": 3009,
-      "trace_hash": "e843c6bfdc1c197700afe893a3c6c6d9a019a78f37102a3eb17e507bf1b8c703",
+      "trace_hash": "50fa60912c37a0e27ce9d6591674b14713b0601a10bfdb9049a888ed575d08e7",
       "policy": "thermostat",
       "jobs": 76,
       "completed": 76,
@@ -1961,7 +1961,7 @@
     {
       "family": "hot_room",
       "seed": 3009,
-      "trace_hash": "e843c6bfdc1c197700afe893a3c6c6d9a019a78f37102a3eb17e507bf1b8c703",
+      "trace_hash": "50fa60912c37a0e27ce9d6591674b14713b0601a10bfdb9049a888ed575d08e7",
       "policy": "learned",
       "jobs": 76,
       "completed": 76,
@@ -1979,7 +1979,7 @@
     {
       "family": "hot_room",
       "seed": 3010,
-      "trace_hash": "a9b6f55bfb0721aa851413a96db75ffa6ac7e393be15e60e977484c68e9d0512",
+      "trace_hash": "e5d5d39cf11700153343771fddad608f855a43a6da6d2d15e7c9ab1531a5acb2",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -1997,7 +1997,7 @@
     {
       "family": "hot_room",
       "seed": 3010,
-      "trace_hash": "a9b6f55bfb0721aa851413a96db75ffa6ac7e393be15e60e977484c68e9d0512",
+      "trace_hash": "e5d5d39cf11700153343771fddad608f855a43a6da6d2d15e7c9ab1531a5acb2",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -2015,7 +2015,7 @@
     {
       "family": "hot_room",
       "seed": 3010,
-      "trace_hash": "a9b6f55bfb0721aa851413a96db75ffa6ac7e393be15e60e977484c68e9d0512",
+      "trace_hash": "e5d5d39cf11700153343771fddad608f855a43a6da6d2d15e7c9ab1531a5acb2",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -2033,7 +2033,7 @@
     {
       "family": "hot_room",
       "seed": 3011,
-      "trace_hash": "4b53dc1648842fd979c0e392c03dbbd54f774621a9095db6137839d7b9aa0033",
+      "trace_hash": "1f26f2e476d93f162fe0a40d9d8d464304c9b8657494a3121787ec8ca5c7b1e7",
       "policy": "fixed",
       "jobs": 78,
       "completed": 78,
@@ -2051,7 +2051,7 @@
     {
       "family": "hot_room",
       "seed": 3011,
-      "trace_hash": "4b53dc1648842fd979c0e392c03dbbd54f774621a9095db6137839d7b9aa0033",
+      "trace_hash": "1f26f2e476d93f162fe0a40d9d8d464304c9b8657494a3121787ec8ca5c7b1e7",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 78,
@@ -2069,7 +2069,7 @@
     {
       "family": "hot_room",
       "seed": 3011,
-      "trace_hash": "4b53dc1648842fd979c0e392c03dbbd54f774621a9095db6137839d7b9aa0033",
+      "trace_hash": "1f26f2e476d93f162fe0a40d9d8d464304c9b8657494a3121787ec8ca5c7b1e7",
       "policy": "learned",
       "jobs": 78,
       "completed": 78,
@@ -2087,7 +2087,7 @@
     {
       "family": "hot_room",
       "seed": 3012,
-      "trace_hash": "af46864c748e058b6ecb876332385b23d22c8ee516e56b1824dea6202ba3865d",
+      "trace_hash": "ce7a2278ad8b546e1f93229f6abda9b249fc39611e67f0f2d812f6fa00e3e9e5",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -2105,7 +2105,7 @@
     {
       "family": "hot_room",
       "seed": 3012,
-      "trace_hash": "af46864c748e058b6ecb876332385b23d22c8ee516e56b1824dea6202ba3865d",
+      "trace_hash": "ce7a2278ad8b546e1f93229f6abda9b249fc39611e67f0f2d812f6fa00e3e9e5",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 82,
@@ -2123,7 +2123,7 @@
     {
       "family": "hot_room",
       "seed": 3012,
-      "trace_hash": "af46864c748e058b6ecb876332385b23d22c8ee516e56b1824dea6202ba3865d",
+      "trace_hash": "ce7a2278ad8b546e1f93229f6abda9b249fc39611e67f0f2d812f6fa00e3e9e5",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -2141,7 +2141,7 @@
     {
       "family": "hot_room",
       "seed": 3013,
-      "trace_hash": "b7fcb268705110e5194289a8dd18be92ffeabc7a9feb554b69a49f2ce7613baf",
+      "trace_hash": "b266a67f36aa1a95559e1fc9b7f98516714d0cc66c4d5812ff4cbb196582f765",
       "policy": "fixed",
       "jobs": 79,
       "completed": 79,
@@ -2159,7 +2159,7 @@
     {
       "family": "hot_room",
       "seed": 3013,
-      "trace_hash": "b7fcb268705110e5194289a8dd18be92ffeabc7a9feb554b69a49f2ce7613baf",
+      "trace_hash": "b266a67f36aa1a95559e1fc9b7f98516714d0cc66c4d5812ff4cbb196582f765",
       "policy": "thermostat",
       "jobs": 79,
       "completed": 79,
@@ -2177,7 +2177,7 @@
     {
       "family": "hot_room",
       "seed": 3013,
-      "trace_hash": "b7fcb268705110e5194289a8dd18be92ffeabc7a9feb554b69a49f2ce7613baf",
+      "trace_hash": "b266a67f36aa1a95559e1fc9b7f98516714d0cc66c4d5812ff4cbb196582f765",
       "policy": "learned",
       "jobs": 79,
       "completed": 79,
@@ -2195,7 +2195,7 @@
     {
       "family": "hot_room",
       "seed": 3014,
-      "trace_hash": "aa17feb5d63950f33ec21208e5820ccfbd9ba525360a08e367db4daeb51d1d5c",
+      "trace_hash": "aa3e495213657bc482891eab45ca6b7662de2e8d2020054aeb1171eabad7dfee",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -2213,7 +2213,7 @@
     {
       "family": "hot_room",
       "seed": 3014,
-      "trace_hash": "aa17feb5d63950f33ec21208e5820ccfbd9ba525360a08e367db4daeb51d1d5c",
+      "trace_hash": "aa3e495213657bc482891eab45ca6b7662de2e8d2020054aeb1171eabad7dfee",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -2231,7 +2231,7 @@
     {
       "family": "hot_room",
       "seed": 3014,
-      "trace_hash": "aa17feb5d63950f33ec21208e5820ccfbd9ba525360a08e367db4daeb51d1d5c",
+      "trace_hash": "aa3e495213657bc482891eab45ca6b7662de2e8d2020054aeb1171eabad7dfee",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -2249,7 +2249,7 @@
     {
       "family": "hot_room",
       "seed": 3015,
-      "trace_hash": "fe90561851c5c880323ea588da056fc6bf251713446a7f5125534b92d142916c",
+      "trace_hash": "0e4c456fe2e610a9755de00a0d8c84a99e7f5ea750214902ed603d8aeab2d3f0",
       "policy": "fixed",
       "jobs": 85,
       "completed": 85,
@@ -2267,7 +2267,7 @@
     {
       "family": "hot_room",
       "seed": 3015,
-      "trace_hash": "fe90561851c5c880323ea588da056fc6bf251713446a7f5125534b92d142916c",
+      "trace_hash": "0e4c456fe2e610a9755de00a0d8c84a99e7f5ea750214902ed603d8aeab2d3f0",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 83,
@@ -2285,7 +2285,7 @@
     {
       "family": "hot_room",
       "seed": 3015,
-      "trace_hash": "fe90561851c5c880323ea588da056fc6bf251713446a7f5125534b92d142916c",
+      "trace_hash": "0e4c456fe2e610a9755de00a0d8c84a99e7f5ea750214902ed603d8aeab2d3f0",
       "policy": "learned",
       "jobs": 85,
       "completed": 85,
@@ -2303,7 +2303,7 @@
     {
       "family": "hot_room",
       "seed": 3016,
-      "trace_hash": "09894d7ad1e075ea6ad99c564cd1f262a8819d1ff1db23ff11fd54cb62546242",
+      "trace_hash": "d51dc2adc06d4bcdaa2349daf378f1465e035ce9874b784f5da18e292e84c00d",
       "policy": "fixed",
       "jobs": 86,
       "completed": 86,
@@ -2321,7 +2321,7 @@
     {
       "family": "hot_room",
       "seed": 3016,
-      "trace_hash": "09894d7ad1e075ea6ad99c564cd1f262a8819d1ff1db23ff11fd54cb62546242",
+      "trace_hash": "d51dc2adc06d4bcdaa2349daf378f1465e035ce9874b784f5da18e292e84c00d",
       "policy": "thermostat",
       "jobs": 86,
       "completed": 79,
@@ -2339,7 +2339,7 @@
     {
       "family": "hot_room",
       "seed": 3016,
-      "trace_hash": "09894d7ad1e075ea6ad99c564cd1f262a8819d1ff1db23ff11fd54cb62546242",
+      "trace_hash": "d51dc2adc06d4bcdaa2349daf378f1465e035ce9874b784f5da18e292e84c00d",
       "policy": "learned",
       "jobs": 86,
       "completed": 86,
@@ -2357,7 +2357,7 @@
     {
       "family": "hot_room",
       "seed": 3017,
-      "trace_hash": "91e16bd3455ca2fe66864c0cdb9bf3e85e5d920179c24ccb3ace22ce4104c559",
+      "trace_hash": "04beef51dbd46a6f1437b9703d715579b930cfc4674e348c82dc75660c64a5e0",
       "policy": "fixed",
       "jobs": 81,
       "completed": 81,
@@ -2375,7 +2375,7 @@
     {
       "family": "hot_room",
       "seed": 3017,
-      "trace_hash": "91e16bd3455ca2fe66864c0cdb9bf3e85e5d920179c24ccb3ace22ce4104c559",
+      "trace_hash": "04beef51dbd46a6f1437b9703d715579b930cfc4674e348c82dc75660c64a5e0",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 78,
@@ -2393,7 +2393,7 @@
     {
       "family": "hot_room",
       "seed": 3017,
-      "trace_hash": "91e16bd3455ca2fe66864c0cdb9bf3e85e5d920179c24ccb3ace22ce4104c559",
+      "trace_hash": "04beef51dbd46a6f1437b9703d715579b930cfc4674e348c82dc75660c64a5e0",
       "policy": "learned",
       "jobs": 81,
       "completed": 81,
@@ -2411,7 +2411,7 @@
     {
       "family": "hot_room",
       "seed": 3018,
-      "trace_hash": "1b04b2b5314184bc6d7afceea96392521204416553dddcede1b3b5e5c07b2e2d",
+      "trace_hash": "eeb6e8c1a03dfa596203996b4b8bc7e2532a06a2f163eca96432075f5674cac8",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -2429,7 +2429,7 @@
     {
       "family": "hot_room",
       "seed": 3018,
-      "trace_hash": "1b04b2b5314184bc6d7afceea96392521204416553dddcede1b3b5e5c07b2e2d",
+      "trace_hash": "eeb6e8c1a03dfa596203996b4b8bc7e2532a06a2f163eca96432075f5674cac8",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 78,
@@ -2447,7 +2447,7 @@
     {
       "family": "hot_room",
       "seed": 3018,
-      "trace_hash": "1b04b2b5314184bc6d7afceea96392521204416553dddcede1b3b5e5c07b2e2d",
+      "trace_hash": "eeb6e8c1a03dfa596203996b4b8bc7e2532a06a2f163eca96432075f5674cac8",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -2465,7 +2465,7 @@
     {
       "family": "hot_room",
       "seed": 3019,
-      "trace_hash": "167e28e392c937d6e178834af8dd165984985980f064bfc16f730986372f3db3",
+      "trace_hash": "164a6ad48afc57b99ee45a65745da1f11d043274ffd5210defb47cd18f9160a6",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -2483,7 +2483,7 @@
     {
       "family": "hot_room",
       "seed": 3019,
-      "trace_hash": "167e28e392c937d6e178834af8dd165984985980f064bfc16f730986372f3db3",
+      "trace_hash": "164a6ad48afc57b99ee45a65745da1f11d043274ffd5210defb47cd18f9160a6",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 79,
@@ -2501,7 +2501,7 @@
     {
       "family": "hot_room",
       "seed": 3019,
-      "trace_hash": "167e28e392c937d6e178834af8dd165984985980f064bfc16f730986372f3db3",
+      "trace_hash": "164a6ad48afc57b99ee45a65745da1f11d043274ffd5210defb47cd18f9160a6",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -2519,7 +2519,7 @@
     {
       "family": "hot_room",
       "seed": 3020,
-      "trace_hash": "b70177bc95e0cc1c274f2870071373040a0fa70a93d36f3adb9bf53aeaaf67f0",
+      "trace_hash": "4e28bae30d14f494f1a3eed61043410cc869fd52ecfb7b9c98b5b1082bd306c6",
       "policy": "fixed",
       "jobs": 80,
       "completed": 80,
@@ -2537,7 +2537,7 @@
     {
       "family": "hot_room",
       "seed": 3020,
-      "trace_hash": "b70177bc95e0cc1c274f2870071373040a0fa70a93d36f3adb9bf53aeaaf67f0",
+      "trace_hash": "4e28bae30d14f494f1a3eed61043410cc869fd52ecfb7b9c98b5b1082bd306c6",
       "policy": "thermostat",
       "jobs": 80,
       "completed": 80,
@@ -2555,7 +2555,7 @@
     {
       "family": "hot_room",
       "seed": 3020,
-      "trace_hash": "b70177bc95e0cc1c274f2870071373040a0fa70a93d36f3adb9bf53aeaaf67f0",
+      "trace_hash": "4e28bae30d14f494f1a3eed61043410cc869fd52ecfb7b9c98b5b1082bd306c6",
       "policy": "learned",
       "jobs": 80,
       "completed": 80,
@@ -2573,7 +2573,7 @@
     {
       "family": "hot_room",
       "seed": 3021,
-      "trace_hash": "1008f71cfbedf63ff3904d6d43b4a1b2a162e7a6710d26b17adeabe6d11ed071",
+      "trace_hash": "3b15ec2a028e07c8ceae0c4ed3b6b4e54e3de7eb932a1d6a267f6388aaab2122",
       "policy": "fixed",
       "jobs": 88,
       "completed": 88,
@@ -2591,7 +2591,7 @@
     {
       "family": "hot_room",
       "seed": 3021,
-      "trace_hash": "1008f71cfbedf63ff3904d6d43b4a1b2a162e7a6710d26b17adeabe6d11ed071",
+      "trace_hash": "3b15ec2a028e07c8ceae0c4ed3b6b4e54e3de7eb932a1d6a267f6388aaab2122",
       "policy": "thermostat",
       "jobs": 88,
       "completed": 82,
@@ -2609,7 +2609,7 @@
     {
       "family": "hot_room",
       "seed": 3021,
-      "trace_hash": "1008f71cfbedf63ff3904d6d43b4a1b2a162e7a6710d26b17adeabe6d11ed071",
+      "trace_hash": "3b15ec2a028e07c8ceae0c4ed3b6b4e54e3de7eb932a1d6a267f6388aaab2122",
       "policy": "learned",
       "jobs": 88,
       "completed": 88,
@@ -2627,7 +2627,7 @@
     {
       "family": "hot_room",
       "seed": 3022,
-      "trace_hash": "fcc4cc444bb08fe31bc23b4d6de4c7536498800ac48db3214db07d9e511be6b6",
+      "trace_hash": "21950c56a4baed6a2dd163030f4a854172c89638bfb3cd9325ce19bdd98daffb",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -2645,7 +2645,7 @@
     {
       "family": "hot_room",
       "seed": 3022,
-      "trace_hash": "fcc4cc444bb08fe31bc23b4d6de4c7536498800ac48db3214db07d9e511be6b6",
+      "trace_hash": "21950c56a4baed6a2dd163030f4a854172c89638bfb3cd9325ce19bdd98daffb",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 81,
@@ -2663,7 +2663,7 @@
     {
       "family": "hot_room",
       "seed": 3022,
-      "trace_hash": "fcc4cc444bb08fe31bc23b4d6de4c7536498800ac48db3214db07d9e511be6b6",
+      "trace_hash": "21950c56a4baed6a2dd163030f4a854172c89638bfb3cd9325ce19bdd98daffb",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -2681,7 +2681,7 @@
     {
       "family": "hot_room",
       "seed": 3023,
-      "trace_hash": "4111eb15ebd25efd1b7872576c2ee024e23bd980fb718a996335881a350ec7b3",
+      "trace_hash": "766c886119df2430e1f6037ad334695930a912b00cba7a92fae11336b28930d2",
       "policy": "fixed",
       "jobs": 81,
       "completed": 81,
@@ -2699,7 +2699,7 @@
     {
       "family": "hot_room",
       "seed": 3023,
-      "trace_hash": "4111eb15ebd25efd1b7872576c2ee024e23bd980fb718a996335881a350ec7b3",
+      "trace_hash": "766c886119df2430e1f6037ad334695930a912b00cba7a92fae11336b28930d2",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 81,
@@ -2717,7 +2717,7 @@
     {
       "family": "hot_room",
       "seed": 3023,
-      "trace_hash": "4111eb15ebd25efd1b7872576c2ee024e23bd980fb718a996335881a350ec7b3",
+      "trace_hash": "766c886119df2430e1f6037ad334695930a912b00cba7a92fae11336b28930d2",
       "policy": "learned",
       "jobs": 81,
       "completed": 81,
@@ -2735,7 +2735,7 @@
     {
       "family": "hot_room",
       "seed": 3024,
-      "trace_hash": "080e4b2265424517e608dea7346713b8526464547d42cffc4a35c896c1ef2053",
+      "trace_hash": "4abfa538b69fdc521cd176950f1324d4fc450b67001a22b48ee01f0addd85ea9",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -2753,7 +2753,7 @@
     {
       "family": "hot_room",
       "seed": 3024,
-      "trace_hash": "080e4b2265424517e608dea7346713b8526464547d42cffc4a35c896c1ef2053",
+      "trace_hash": "4abfa538b69fdc521cd176950f1324d4fc450b67001a22b48ee01f0addd85ea9",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 82,
@@ -2771,7 +2771,7 @@
     {
       "family": "hot_room",
       "seed": 3024,
-      "trace_hash": "080e4b2265424517e608dea7346713b8526464547d42cffc4a35c896c1ef2053",
+      "trace_hash": "4abfa538b69fdc521cd176950f1324d4fc450b67001a22b48ee01f0addd85ea9",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -2789,7 +2789,7 @@
     {
       "family": "poor_cooling",
       "seed": 3001,
-      "trace_hash": "a78c6fcf4dc552e5c0cf0766b13e493a1bf23e4ab51574f84ad9bd83b36543c2",
+      "trace_hash": "bfdbba8110f5d2f92c1e3c473862d8f58ac01e1b72acd595803c2d2351427e52",
       "policy": "fixed",
       "jobs": 78,
       "completed": 78,
@@ -2807,7 +2807,7 @@
     {
       "family": "poor_cooling",
       "seed": 3001,
-      "trace_hash": "a78c6fcf4dc552e5c0cf0766b13e493a1bf23e4ab51574f84ad9bd83b36543c2",
+      "trace_hash": "bfdbba8110f5d2f92c1e3c473862d8f58ac01e1b72acd595803c2d2351427e52",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 78,
@@ -2825,7 +2825,7 @@
     {
       "family": "poor_cooling",
       "seed": 3001,
-      "trace_hash": "a78c6fcf4dc552e5c0cf0766b13e493a1bf23e4ab51574f84ad9bd83b36543c2",
+      "trace_hash": "bfdbba8110f5d2f92c1e3c473862d8f58ac01e1b72acd595803c2d2351427e52",
       "policy": "learned",
       "jobs": 78,
       "completed": 78,
@@ -2843,7 +2843,7 @@
     {
       "family": "poor_cooling",
       "seed": 3002,
-      "trace_hash": "aa0f0636819c8b9c7a0fe3b76d0aa2b7b7a598ddfd23af73dd62cf8170c6d130",
+      "trace_hash": "34d1a7da839f694afcf129231fc128d486df800d0e2a225de58dbfb85761d2da",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -2861,7 +2861,7 @@
     {
       "family": "poor_cooling",
       "seed": 3002,
-      "trace_hash": "aa0f0636819c8b9c7a0fe3b76d0aa2b7b7a598ddfd23af73dd62cf8170c6d130",
+      "trace_hash": "34d1a7da839f694afcf129231fc128d486df800d0e2a225de58dbfb85761d2da",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -2879,7 +2879,7 @@
     {
       "family": "poor_cooling",
       "seed": 3002,
-      "trace_hash": "aa0f0636819c8b9c7a0fe3b76d0aa2b7b7a598ddfd23af73dd62cf8170c6d130",
+      "trace_hash": "34d1a7da839f694afcf129231fc128d486df800d0e2a225de58dbfb85761d2da",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -2897,7 +2897,7 @@
     {
       "family": "poor_cooling",
       "seed": 3003,
-      "trace_hash": "c6ccbafa754954e71564010ea669af943872671a4f0668edd28ce1fa7f27d102",
+      "trace_hash": "a754d5789743dac847b93dfabfd7836f4503a63fc3e2852355606c22093bff1d",
       "policy": "fixed",
       "jobs": 85,
       "completed": 85,
@@ -2915,7 +2915,7 @@
     {
       "family": "poor_cooling",
       "seed": 3003,
-      "trace_hash": "c6ccbafa754954e71564010ea669af943872671a4f0668edd28ce1fa7f27d102",
+      "trace_hash": "a754d5789743dac847b93dfabfd7836f4503a63fc3e2852355606c22093bff1d",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 85,
@@ -2933,7 +2933,7 @@
     {
       "family": "poor_cooling",
       "seed": 3003,
-      "trace_hash": "c6ccbafa754954e71564010ea669af943872671a4f0668edd28ce1fa7f27d102",
+      "trace_hash": "a754d5789743dac847b93dfabfd7836f4503a63fc3e2852355606c22093bff1d",
       "policy": "learned",
       "jobs": 85,
       "completed": 85,
@@ -2951,7 +2951,7 @@
     {
       "family": "poor_cooling",
       "seed": 3004,
-      "trace_hash": "43842814b4ccb7940678fa9aab94cf82cc4050b1ac8c3a5d99679da5b34e438a",
+      "trace_hash": "7380840aa03d66ff3586bd4ec54b2bada15c466da1a3aefe806dbd7e3d5ef19d",
       "policy": "fixed",
       "jobs": 78,
       "completed": 78,
@@ -2969,7 +2969,7 @@
     {
       "family": "poor_cooling",
       "seed": 3004,
-      "trace_hash": "43842814b4ccb7940678fa9aab94cf82cc4050b1ac8c3a5d99679da5b34e438a",
+      "trace_hash": "7380840aa03d66ff3586bd4ec54b2bada15c466da1a3aefe806dbd7e3d5ef19d",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 78,
@@ -2987,7 +2987,7 @@
     {
       "family": "poor_cooling",
       "seed": 3004,
-      "trace_hash": "43842814b4ccb7940678fa9aab94cf82cc4050b1ac8c3a5d99679da5b34e438a",
+      "trace_hash": "7380840aa03d66ff3586bd4ec54b2bada15c466da1a3aefe806dbd7e3d5ef19d",
       "policy": "learned",
       "jobs": 78,
       "completed": 78,
@@ -3005,7 +3005,7 @@
     {
       "family": "poor_cooling",
       "seed": 3005,
-      "trace_hash": "6ca55506a250bacca027b88a532317e1e451d46ee3881e08dc08bad1eaa4b121",
+      "trace_hash": "507cfff52b1cda950e517974bf8b09849682221a9d3cf1fb5c1926455e976b7f",
       "policy": "fixed",
       "jobs": 85,
       "completed": 85,
@@ -3023,7 +3023,7 @@
     {
       "family": "poor_cooling",
       "seed": 3005,
-      "trace_hash": "6ca55506a250bacca027b88a532317e1e451d46ee3881e08dc08bad1eaa4b121",
+      "trace_hash": "507cfff52b1cda950e517974bf8b09849682221a9d3cf1fb5c1926455e976b7f",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 85,
@@ -3041,7 +3041,7 @@
     {
       "family": "poor_cooling",
       "seed": 3005,
-      "trace_hash": "6ca55506a250bacca027b88a532317e1e451d46ee3881e08dc08bad1eaa4b121",
+      "trace_hash": "507cfff52b1cda950e517974bf8b09849682221a9d3cf1fb5c1926455e976b7f",
       "policy": "learned",
       "jobs": 85,
       "completed": 85,
@@ -3059,7 +3059,7 @@
     {
       "family": "poor_cooling",
       "seed": 3006,
-      "trace_hash": "80bfe6f2c9fac622c7876a21758c7282a8ee19a40fbd349000e155b23272637c",
+      "trace_hash": "2bcb2540ed9da15d2c3fae95f10038d98fdaa2e27375693d38e8fc6014db11d7",
       "policy": "fixed",
       "jobs": 81,
       "completed": 81,
@@ -3077,7 +3077,7 @@
     {
       "family": "poor_cooling",
       "seed": 3006,
-      "trace_hash": "80bfe6f2c9fac622c7876a21758c7282a8ee19a40fbd349000e155b23272637c",
+      "trace_hash": "2bcb2540ed9da15d2c3fae95f10038d98fdaa2e27375693d38e8fc6014db11d7",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 81,
@@ -3095,7 +3095,7 @@
     {
       "family": "poor_cooling",
       "seed": 3006,
-      "trace_hash": "80bfe6f2c9fac622c7876a21758c7282a8ee19a40fbd349000e155b23272637c",
+      "trace_hash": "2bcb2540ed9da15d2c3fae95f10038d98fdaa2e27375693d38e8fc6014db11d7",
       "policy": "learned",
       "jobs": 81,
       "completed": 81,
@@ -3113,7 +3113,7 @@
     {
       "family": "poor_cooling",
       "seed": 3007,
-      "trace_hash": "66d1c07179cb77e7190e5124453a4d96397b89683bf54f0962b1717ba9541736",
+      "trace_hash": "0efb928bfbc3e23d7960a22bde01e401231535a7c444937dbc24e56d4b44d472",
       "policy": "fixed",
       "jobs": 80,
       "completed": 80,
@@ -3131,7 +3131,7 @@
     {
       "family": "poor_cooling",
       "seed": 3007,
-      "trace_hash": "66d1c07179cb77e7190e5124453a4d96397b89683bf54f0962b1717ba9541736",
+      "trace_hash": "0efb928bfbc3e23d7960a22bde01e401231535a7c444937dbc24e56d4b44d472",
       "policy": "thermostat",
       "jobs": 80,
       "completed": 80,
@@ -3149,7 +3149,7 @@
     {
       "family": "poor_cooling",
       "seed": 3007,
-      "trace_hash": "66d1c07179cb77e7190e5124453a4d96397b89683bf54f0962b1717ba9541736",
+      "trace_hash": "0efb928bfbc3e23d7960a22bde01e401231535a7c444937dbc24e56d4b44d472",
       "policy": "learned",
       "jobs": 80,
       "completed": 80,
@@ -3167,7 +3167,7 @@
     {
       "family": "poor_cooling",
       "seed": 3008,
-      "trace_hash": "8b64847f802bea827d4ed33b0dad775bdd472b6aa2785553644de7df793767ac",
+      "trace_hash": "de018bf8c8e7ec8896c7df86f1b871090080c11572fac36b9775ffff14926f43",
       "policy": "fixed",
       "jobs": 84,
       "completed": 84,
@@ -3185,7 +3185,7 @@
     {
       "family": "poor_cooling",
       "seed": 3008,
-      "trace_hash": "8b64847f802bea827d4ed33b0dad775bdd472b6aa2785553644de7df793767ac",
+      "trace_hash": "de018bf8c8e7ec8896c7df86f1b871090080c11572fac36b9775ffff14926f43",
       "policy": "thermostat",
       "jobs": 84,
       "completed": 84,
@@ -3203,7 +3203,7 @@
     {
       "family": "poor_cooling",
       "seed": 3008,
-      "trace_hash": "8b64847f802bea827d4ed33b0dad775bdd472b6aa2785553644de7df793767ac",
+      "trace_hash": "de018bf8c8e7ec8896c7df86f1b871090080c11572fac36b9775ffff14926f43",
       "policy": "learned",
       "jobs": 84,
       "completed": 84,
@@ -3221,7 +3221,7 @@
     {
       "family": "poor_cooling",
       "seed": 3009,
-      "trace_hash": "61d0b5a5b01b58cad7ffc916ef4113c48b02d6eb94c8f51e6147a32839f65a0d",
+      "trace_hash": "11d5fd0636862f68dc83d9c79aef25aef73cefc794c39658914c6991e1aaaa2b",
       "policy": "fixed",
       "jobs": 76,
       "completed": 76,
@@ -3239,7 +3239,7 @@
     {
       "family": "poor_cooling",
       "seed": 3009,
-      "trace_hash": "61d0b5a5b01b58cad7ffc916ef4113c48b02d6eb94c8f51e6147a32839f65a0d",
+      "trace_hash": "11d5fd0636862f68dc83d9c79aef25aef73cefc794c39658914c6991e1aaaa2b",
       "policy": "thermostat",
       "jobs": 76,
       "completed": 76,
@@ -3257,7 +3257,7 @@
     {
       "family": "poor_cooling",
       "seed": 3009,
-      "trace_hash": "61d0b5a5b01b58cad7ffc916ef4113c48b02d6eb94c8f51e6147a32839f65a0d",
+      "trace_hash": "11d5fd0636862f68dc83d9c79aef25aef73cefc794c39658914c6991e1aaaa2b",
       "policy": "learned",
       "jobs": 76,
       "completed": 76,
@@ -3275,7 +3275,7 @@
     {
       "family": "poor_cooling",
       "seed": 3010,
-      "trace_hash": "9699e74cc9c456dff1ead84de2f2d3bf410baab17992fb0ef78a39c587866dd3",
+      "trace_hash": "e0044aa9c16d4638c333b05e57ef46a77efff5eb5733f65a0101f68aeaa94ed6",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -3293,7 +3293,7 @@
     {
       "family": "poor_cooling",
       "seed": 3010,
-      "trace_hash": "9699e74cc9c456dff1ead84de2f2d3bf410baab17992fb0ef78a39c587866dd3",
+      "trace_hash": "e0044aa9c16d4638c333b05e57ef46a77efff5eb5733f65a0101f68aeaa94ed6",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -3311,7 +3311,7 @@
     {
       "family": "poor_cooling",
       "seed": 3010,
-      "trace_hash": "9699e74cc9c456dff1ead84de2f2d3bf410baab17992fb0ef78a39c587866dd3",
+      "trace_hash": "e0044aa9c16d4638c333b05e57ef46a77efff5eb5733f65a0101f68aeaa94ed6",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -3329,7 +3329,7 @@
     {
       "family": "poor_cooling",
       "seed": 3011,
-      "trace_hash": "372d5949030f132c09a6351f97e04341f3eba2b49e57ccd0261c112026b5714a",
+      "trace_hash": "6153a3d9995bbaa8d3dd6b441f1e1af4db43cd79d86f1564658b058b34310195",
       "policy": "fixed",
       "jobs": 78,
       "completed": 78,
@@ -3347,7 +3347,7 @@
     {
       "family": "poor_cooling",
       "seed": 3011,
-      "trace_hash": "372d5949030f132c09a6351f97e04341f3eba2b49e57ccd0261c112026b5714a",
+      "trace_hash": "6153a3d9995bbaa8d3dd6b441f1e1af4db43cd79d86f1564658b058b34310195",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 78,
@@ -3365,7 +3365,7 @@
     {
       "family": "poor_cooling",
       "seed": 3011,
-      "trace_hash": "372d5949030f132c09a6351f97e04341f3eba2b49e57ccd0261c112026b5714a",
+      "trace_hash": "6153a3d9995bbaa8d3dd6b441f1e1af4db43cd79d86f1564658b058b34310195",
       "policy": "learned",
       "jobs": 78,
       "completed": 78,
@@ -3383,7 +3383,7 @@
     {
       "family": "poor_cooling",
       "seed": 3012,
-      "trace_hash": "52db8adab35b9530e014eaed169500bde76ab54101bdc977174d9d530aa2caf8",
+      "trace_hash": "2aa89d125cdc5495f034d3eae3561d2dd46bef59f9cf9432dd30b94e3979b8c8",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -3401,7 +3401,7 @@
     {
       "family": "poor_cooling",
       "seed": 3012,
-      "trace_hash": "52db8adab35b9530e014eaed169500bde76ab54101bdc977174d9d530aa2caf8",
+      "trace_hash": "2aa89d125cdc5495f034d3eae3561d2dd46bef59f9cf9432dd30b94e3979b8c8",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 82,
@@ -3419,7 +3419,7 @@
     {
       "family": "poor_cooling",
       "seed": 3012,
-      "trace_hash": "52db8adab35b9530e014eaed169500bde76ab54101bdc977174d9d530aa2caf8",
+      "trace_hash": "2aa89d125cdc5495f034d3eae3561d2dd46bef59f9cf9432dd30b94e3979b8c8",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -3437,7 +3437,7 @@
     {
       "family": "poor_cooling",
       "seed": 3013,
-      "trace_hash": "73e6edea878bb00938a022cd9bb306e70470d6bc5a267d28fce3c64a536baed6",
+      "trace_hash": "124987c35509ce836d44726695a8401bde7ed130343820cc39b21f80aa1bd501",
       "policy": "fixed",
       "jobs": 79,
       "completed": 79,
@@ -3455,7 +3455,7 @@
     {
       "family": "poor_cooling",
       "seed": 3013,
-      "trace_hash": "73e6edea878bb00938a022cd9bb306e70470d6bc5a267d28fce3c64a536baed6",
+      "trace_hash": "124987c35509ce836d44726695a8401bde7ed130343820cc39b21f80aa1bd501",
       "policy": "thermostat",
       "jobs": 79,
       "completed": 79,
@@ -3473,7 +3473,7 @@
     {
       "family": "poor_cooling",
       "seed": 3013,
-      "trace_hash": "73e6edea878bb00938a022cd9bb306e70470d6bc5a267d28fce3c64a536baed6",
+      "trace_hash": "124987c35509ce836d44726695a8401bde7ed130343820cc39b21f80aa1bd501",
       "policy": "learned",
       "jobs": 79,
       "completed": 79,
@@ -3491,7 +3491,7 @@
     {
       "family": "poor_cooling",
       "seed": 3014,
-      "trace_hash": "41b590ba933d4778013822f054a4ae55ca13bc802c9ff2f917e1cb733951bfc6",
+      "trace_hash": "466974043623280399887a19e86562b251d7e0ff33d9f1b0f110eaa5b9d1749e",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -3509,7 +3509,7 @@
     {
       "family": "poor_cooling",
       "seed": 3014,
-      "trace_hash": "41b590ba933d4778013822f054a4ae55ca13bc802c9ff2f917e1cb733951bfc6",
+      "trace_hash": "466974043623280399887a19e86562b251d7e0ff33d9f1b0f110eaa5b9d1749e",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -3527,7 +3527,7 @@
     {
       "family": "poor_cooling",
       "seed": 3014,
-      "trace_hash": "41b590ba933d4778013822f054a4ae55ca13bc802c9ff2f917e1cb733951bfc6",
+      "trace_hash": "466974043623280399887a19e86562b251d7e0ff33d9f1b0f110eaa5b9d1749e",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -3545,7 +3545,7 @@
     {
       "family": "poor_cooling",
       "seed": 3015,
-      "trace_hash": "eba79333e5f5a3ed823da5e283c5a1c14705ab8c386e7dc96749e45b1fe26548",
+      "trace_hash": "4245b11c80c6ce2688349ca203633404d252060be7ed32ab6e67c832e89a64f1",
       "policy": "fixed",
       "jobs": 85,
       "completed": 85,
@@ -3563,7 +3563,7 @@
     {
       "family": "poor_cooling",
       "seed": 3015,
-      "trace_hash": "eba79333e5f5a3ed823da5e283c5a1c14705ab8c386e7dc96749e45b1fe26548",
+      "trace_hash": "4245b11c80c6ce2688349ca203633404d252060be7ed32ab6e67c832e89a64f1",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 85,
@@ -3581,7 +3581,7 @@
     {
       "family": "poor_cooling",
       "seed": 3015,
-      "trace_hash": "eba79333e5f5a3ed823da5e283c5a1c14705ab8c386e7dc96749e45b1fe26548",
+      "trace_hash": "4245b11c80c6ce2688349ca203633404d252060be7ed32ab6e67c832e89a64f1",
       "policy": "learned",
       "jobs": 85,
       "completed": 85,
@@ -3599,7 +3599,7 @@
     {
       "family": "poor_cooling",
       "seed": 3016,
-      "trace_hash": "d3fc0fe02d6ace62880df9beaac60f074a0bd266c4c684ac53ae15273ed62c12",
+      "trace_hash": "b9be5356ffbe3c5d0e6845f7fe3e13b1be34bb2133a6c2d3e011edd80a69423e",
       "policy": "fixed",
       "jobs": 86,
       "completed": 86,
@@ -3617,7 +3617,7 @@
     {
       "family": "poor_cooling",
       "seed": 3016,
-      "trace_hash": "d3fc0fe02d6ace62880df9beaac60f074a0bd266c4c684ac53ae15273ed62c12",
+      "trace_hash": "b9be5356ffbe3c5d0e6845f7fe3e13b1be34bb2133a6c2d3e011edd80a69423e",
       "policy": "thermostat",
       "jobs": 86,
       "completed": 81,
@@ -3635,7 +3635,7 @@
     {
       "family": "poor_cooling",
       "seed": 3016,
-      "trace_hash": "d3fc0fe02d6ace62880df9beaac60f074a0bd266c4c684ac53ae15273ed62c12",
+      "trace_hash": "b9be5356ffbe3c5d0e6845f7fe3e13b1be34bb2133a6c2d3e011edd80a69423e",
       "policy": "learned",
       "jobs": 86,
       "completed": 86,
@@ -3653,7 +3653,7 @@
     {
       "family": "poor_cooling",
       "seed": 3017,
-      "trace_hash": "0dd28b2306ef2b6f3bffe44a233e0f86c9eb6dba2a7d4843820881953d2b4a5d",
+      "trace_hash": "9e793252625ba4723ce0a537563e47bfacd00f8871f24ac8430479ec4e911e04",
       "policy": "fixed",
       "jobs": 81,
       "completed": 81,
@@ -3671,7 +3671,7 @@
     {
       "family": "poor_cooling",
       "seed": 3017,
-      "trace_hash": "0dd28b2306ef2b6f3bffe44a233e0f86c9eb6dba2a7d4843820881953d2b4a5d",
+      "trace_hash": "9e793252625ba4723ce0a537563e47bfacd00f8871f24ac8430479ec4e911e04",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 80,
@@ -3689,7 +3689,7 @@
     {
       "family": "poor_cooling",
       "seed": 3017,
-      "trace_hash": "0dd28b2306ef2b6f3bffe44a233e0f86c9eb6dba2a7d4843820881953d2b4a5d",
+      "trace_hash": "9e793252625ba4723ce0a537563e47bfacd00f8871f24ac8430479ec4e911e04",
       "policy": "learned",
       "jobs": 81,
       "completed": 81,
@@ -3707,7 +3707,7 @@
     {
       "family": "poor_cooling",
       "seed": 3018,
-      "trace_hash": "53a4560c9c5e6204da1b19ce500faadc47d2d012483cba50cfcc927f53b10e23",
+      "trace_hash": "d7fb7cc16e57ec7c73f69fd2aa2ec906e7bd80edc7b073f152ad277d30f301aa",
       "policy": "fixed",
       "jobs": 83,
       "completed": 83,
@@ -3725,7 +3725,7 @@
     {
       "family": "poor_cooling",
       "seed": 3018,
-      "trace_hash": "53a4560c9c5e6204da1b19ce500faadc47d2d012483cba50cfcc927f53b10e23",
+      "trace_hash": "d7fb7cc16e57ec7c73f69fd2aa2ec906e7bd80edc7b073f152ad277d30f301aa",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 83,
@@ -3743,7 +3743,7 @@
     {
       "family": "poor_cooling",
       "seed": 3018,
-      "trace_hash": "53a4560c9c5e6204da1b19ce500faadc47d2d012483cba50cfcc927f53b10e23",
+      "trace_hash": "d7fb7cc16e57ec7c73f69fd2aa2ec906e7bd80edc7b073f152ad277d30f301aa",
       "policy": "learned",
       "jobs": 83,
       "completed": 83,
@@ -3761,7 +3761,7 @@
     {
       "family": "poor_cooling",
       "seed": 3019,
-      "trace_hash": "8bccd552592a1311f4f76975a54c3876aabad100b5259fcdb5ab1b6ce4a393b5",
+      "trace_hash": "4a7147fceb6ea338d3727389b9ef872d115c84944d1d0f967c183f2dbdd45438",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -3779,7 +3779,7 @@
     {
       "family": "poor_cooling",
       "seed": 3019,
-      "trace_hash": "8bccd552592a1311f4f76975a54c3876aabad100b5259fcdb5ab1b6ce4a393b5",
+      "trace_hash": "4a7147fceb6ea338d3727389b9ef872d115c84944d1d0f967c183f2dbdd45438",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 82,
@@ -3797,7 +3797,7 @@
     {
       "family": "poor_cooling",
       "seed": 3019,
-      "trace_hash": "8bccd552592a1311f4f76975a54c3876aabad100b5259fcdb5ab1b6ce4a393b5",
+      "trace_hash": "4a7147fceb6ea338d3727389b9ef872d115c84944d1d0f967c183f2dbdd45438",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -3815,7 +3815,7 @@
     {
       "family": "poor_cooling",
       "seed": 3020,
-      "trace_hash": "53843e1f59a06244c138b02e2c45facd2cd65ccd4dc2e967a8928a66a5b18730",
+      "trace_hash": "0642a34ba6ed2c2a8c5fc0abb1bc14b27cd09c6f220f8379be2090569f184bd8",
       "policy": "fixed",
       "jobs": 80,
       "completed": 80,
@@ -3833,7 +3833,7 @@
     {
       "family": "poor_cooling",
       "seed": 3020,
-      "trace_hash": "53843e1f59a06244c138b02e2c45facd2cd65ccd4dc2e967a8928a66a5b18730",
+      "trace_hash": "0642a34ba6ed2c2a8c5fc0abb1bc14b27cd09c6f220f8379be2090569f184bd8",
       "policy": "thermostat",
       "jobs": 80,
       "completed": 80,
@@ -3851,7 +3851,7 @@
     {
       "family": "poor_cooling",
       "seed": 3020,
-      "trace_hash": "53843e1f59a06244c138b02e2c45facd2cd65ccd4dc2e967a8928a66a5b18730",
+      "trace_hash": "0642a34ba6ed2c2a8c5fc0abb1bc14b27cd09c6f220f8379be2090569f184bd8",
       "policy": "learned",
       "jobs": 80,
       "completed": 80,
@@ -3869,7 +3869,7 @@
     {
       "family": "poor_cooling",
       "seed": 3021,
-      "trace_hash": "8a0118b6930b6bf51b0e8f29e8bc97ddb526263fa158a8939a6fceba637c532b",
+      "trace_hash": "6e91ce6fed03b0e52b8a13e5dba87358da39a359d3c9efccd87f17ddd15d9b9e",
       "policy": "fixed",
       "jobs": 88,
       "completed": 88,
@@ -3887,7 +3887,7 @@
     {
       "family": "poor_cooling",
       "seed": 3021,
-      "trace_hash": "8a0118b6930b6bf51b0e8f29e8bc97ddb526263fa158a8939a6fceba637c532b",
+      "trace_hash": "6e91ce6fed03b0e52b8a13e5dba87358da39a359d3c9efccd87f17ddd15d9b9e",
       "policy": "thermostat",
       "jobs": 88,
       "completed": 84,
@@ -3905,7 +3905,7 @@
     {
       "family": "poor_cooling",
       "seed": 3021,
-      "trace_hash": "8a0118b6930b6bf51b0e8f29e8bc97ddb526263fa158a8939a6fceba637c532b",
+      "trace_hash": "6e91ce6fed03b0e52b8a13e5dba87358da39a359d3c9efccd87f17ddd15d9b9e",
       "policy": "learned",
       "jobs": 88,
       "completed": 88,
@@ -3923,7 +3923,7 @@
     {
       "family": "poor_cooling",
       "seed": 3022,
-      "trace_hash": "cd18df3288bd9b66a9a44f2f6f7d54c794fe0fcb7c96859cb950a4a14aa3cf83",
+      "trace_hash": "58a26902a508c263dfe28b7eb594092be380144f248e78f4277f3ecc0c1bb4c0",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -3941,7 +3941,7 @@
     {
       "family": "poor_cooling",
       "seed": 3022,
-      "trace_hash": "cd18df3288bd9b66a9a44f2f6f7d54c794fe0fcb7c96859cb950a4a14aa3cf83",
+      "trace_hash": "58a26902a508c263dfe28b7eb594092be380144f248e78f4277f3ecc0c1bb4c0",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 82,
@@ -3959,7 +3959,7 @@
     {
       "family": "poor_cooling",
       "seed": 3022,
-      "trace_hash": "cd18df3288bd9b66a9a44f2f6f7d54c794fe0fcb7c96859cb950a4a14aa3cf83",
+      "trace_hash": "58a26902a508c263dfe28b7eb594092be380144f248e78f4277f3ecc0c1bb4c0",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -3977,7 +3977,7 @@
     {
       "family": "poor_cooling",
       "seed": 3023,
-      "trace_hash": "222d9556c2ed56e6f10a6b13204016953653cbf092d8b8575b9fe9dfe8126daf",
+      "trace_hash": "fbe20831ad77a8fea61262cdb7a056b74b611e9413ce91288faeb9e60a6fe22e",
       "policy": "fixed",
       "jobs": 81,
       "completed": 81,
@@ -3995,7 +3995,7 @@
     {
       "family": "poor_cooling",
       "seed": 3023,
-      "trace_hash": "222d9556c2ed56e6f10a6b13204016953653cbf092d8b8575b9fe9dfe8126daf",
+      "trace_hash": "fbe20831ad77a8fea61262cdb7a056b74b611e9413ce91288faeb9e60a6fe22e",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 81,
@@ -4013,7 +4013,7 @@
     {
       "family": "poor_cooling",
       "seed": 3023,
-      "trace_hash": "222d9556c2ed56e6f10a6b13204016953653cbf092d8b8575b9fe9dfe8126daf",
+      "trace_hash": "fbe20831ad77a8fea61262cdb7a056b74b611e9413ce91288faeb9e60a6fe22e",
       "policy": "learned",
       "jobs": 81,
       "completed": 81,
@@ -4031,7 +4031,7 @@
     {
       "family": "poor_cooling",
       "seed": 3024,
-      "trace_hash": "99b7b716aa2fcad1adfa2dcef740f23b6df955ba0128f73d7da089c3912297f7",
+      "trace_hash": "840e702489a8a3e9c187f5a33ce4de3b74216da542045dbaa55ddec327bc2275",
       "policy": "fixed",
       "jobs": 82,
       "completed": 82,
@@ -4049,7 +4049,7 @@
     {
       "family": "poor_cooling",
       "seed": 3024,
-      "trace_hash": "99b7b716aa2fcad1adfa2dcef740f23b6df955ba0128f73d7da089c3912297f7",
+      "trace_hash": "840e702489a8a3e9c187f5a33ce4de3b74216da542045dbaa55ddec327bc2275",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 82,
@@ -4067,7 +4067,7 @@
     {
       "family": "poor_cooling",
       "seed": 3024,
-      "trace_hash": "99b7b716aa2fcad1adfa2dcef740f23b6df955ba0128f73d7da089c3912297f7",
+      "trace_hash": "840e702489a8a3e9c187f5a33ce4de3b74216da542045dbaa55ddec327bc2275",
       "policy": "learned",
       "jobs": 82,
       "completed": 82,
@@ -4085,7 +4085,7 @@
     {
       "family": "overload",
       "seed": 3001,
-      "trace_hash": "1fd5ba974fa6709b2cf2128c30a2c27b7f5b19477f126ddb1d6692e9aebd7d55",
+      "trace_hash": "dafa7930b9eacaea6cba83b6a1abe34c84269727021fb0e6fd49936d2871dd82",
       "policy": "fixed",
       "jobs": 75,
       "completed": 68,
@@ -4103,7 +4103,7 @@
     {
       "family": "overload",
       "seed": 3001,
-      "trace_hash": "1fd5ba974fa6709b2cf2128c30a2c27b7f5b19477f126ddb1d6692e9aebd7d55",
+      "trace_hash": "dafa7930b9eacaea6cba83b6a1abe34c84269727021fb0e6fd49936d2871dd82",
       "policy": "thermostat",
       "jobs": 75,
       "completed": 53,
@@ -4121,7 +4121,7 @@
     {
       "family": "overload",
       "seed": 3001,
-      "trace_hash": "1fd5ba974fa6709b2cf2128c30a2c27b7f5b19477f126ddb1d6692e9aebd7d55",
+      "trace_hash": "dafa7930b9eacaea6cba83b6a1abe34c84269727021fb0e6fd49936d2871dd82",
       "policy": "learned",
       "jobs": 75,
       "completed": 61,
@@ -4139,7 +4139,7 @@
     {
       "family": "overload",
       "seed": 3002,
-      "trace_hash": "6e39ee5266ae2f77f8f59e051a2b61d8409a2d95165257b67a6f539c5bb7040c",
+      "trace_hash": "1204f6e97221a565896bf6d3f6b250f1414ad1ca1fa1593e2823fe3d02440cf9",
       "policy": "fixed",
       "jobs": 83,
       "completed": 72,
@@ -4157,7 +4157,7 @@
     {
       "family": "overload",
       "seed": 3002,
-      "trace_hash": "6e39ee5266ae2f77f8f59e051a2b61d8409a2d95165257b67a6f539c5bb7040c",
+      "trace_hash": "1204f6e97221a565896bf6d3f6b250f1414ad1ca1fa1593e2823fe3d02440cf9",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 56,
@@ -4175,7 +4175,7 @@
     {
       "family": "overload",
       "seed": 3002,
-      "trace_hash": "6e39ee5266ae2f77f8f59e051a2b61d8409a2d95165257b67a6f539c5bb7040c",
+      "trace_hash": "1204f6e97221a565896bf6d3f6b250f1414ad1ca1fa1593e2823fe3d02440cf9",
       "policy": "learned",
       "jobs": 83,
       "completed": 64,
@@ -4193,7 +4193,7 @@
     {
       "family": "overload",
       "seed": 3003,
-      "trace_hash": "f32c09f05654adbdb667853d237b213c92c846cd1be6b447362926cde7870657",
+      "trace_hash": "2d4d751bb6a26e612f1123adf262f37dfc56fea93fcbc68c19373ae671ee5c90",
       "policy": "fixed",
       "jobs": 83,
       "completed": 71,
@@ -4211,7 +4211,7 @@
     {
       "family": "overload",
       "seed": 3003,
-      "trace_hash": "f32c09f05654adbdb667853d237b213c92c846cd1be6b447362926cde7870657",
+      "trace_hash": "2d4d751bb6a26e612f1123adf262f37dfc56fea93fcbc68c19373ae671ee5c90",
       "policy": "thermostat",
       "jobs": 83,
       "completed": 56,
@@ -4229,7 +4229,7 @@
     {
       "family": "overload",
       "seed": 3003,
-      "trace_hash": "f32c09f05654adbdb667853d237b213c92c846cd1be6b447362926cde7870657",
+      "trace_hash": "2d4d751bb6a26e612f1123adf262f37dfc56fea93fcbc68c19373ae671ee5c90",
       "policy": "learned",
       "jobs": 83,
       "completed": 63,
@@ -4247,7 +4247,7 @@
     {
       "family": "overload",
       "seed": 3004,
-      "trace_hash": "0f57f44469c88e56172fc49646697a5add00e0929c74b594bcee36e391387cf1",
+      "trace_hash": "ea22057e5bc9602fe78c5c86d8933d85a850238bd7984a470a1919be54a1908e",
       "policy": "fixed",
       "jobs": 84,
       "completed": 71,
@@ -4265,7 +4265,7 @@
     {
       "family": "overload",
       "seed": 3004,
-      "trace_hash": "0f57f44469c88e56172fc49646697a5add00e0929c74b594bcee36e391387cf1",
+      "trace_hash": "ea22057e5bc9602fe78c5c86d8933d85a850238bd7984a470a1919be54a1908e",
       "policy": "thermostat",
       "jobs": 84,
       "completed": 56,
@@ -4283,7 +4283,7 @@
     {
       "family": "overload",
       "seed": 3004,
-      "trace_hash": "0f57f44469c88e56172fc49646697a5add00e0929c74b594bcee36e391387cf1",
+      "trace_hash": "ea22057e5bc9602fe78c5c86d8933d85a850238bd7984a470a1919be54a1908e",
       "policy": "learned",
       "jobs": 84,
       "completed": 63,
@@ -4301,7 +4301,7 @@
     {
       "family": "overload",
       "seed": 3005,
-      "trace_hash": "dfb5f5c1493bf3daf601a1a66da5c59cf23b139234f851c80c3e86faad6da947",
+      "trace_hash": "62cbdcdb66b3f7aa7ab03cea7de6ac96e69dca9335df589a0f83513d0bbd3c3c",
       "policy": "fixed",
       "jobs": 79,
       "completed": 72,
@@ -4319,7 +4319,7 @@
     {
       "family": "overload",
       "seed": 3005,
-      "trace_hash": "dfb5f5c1493bf3daf601a1a66da5c59cf23b139234f851c80c3e86faad6da947",
+      "trace_hash": "62cbdcdb66b3f7aa7ab03cea7de6ac96e69dca9335df589a0f83513d0bbd3c3c",
       "policy": "thermostat",
       "jobs": 79,
       "completed": 56,
@@ -4337,7 +4337,7 @@
     {
       "family": "overload",
       "seed": 3005,
-      "trace_hash": "dfb5f5c1493bf3daf601a1a66da5c59cf23b139234f851c80c3e86faad6da947",
+      "trace_hash": "62cbdcdb66b3f7aa7ab03cea7de6ac96e69dca9335df589a0f83513d0bbd3c3c",
       "policy": "learned",
       "jobs": 79,
       "completed": 64,
@@ -4355,7 +4355,7 @@
     {
       "family": "overload",
       "seed": 3006,
-      "trace_hash": "90967ccbfdb01a157f23543bf2609e12106a5493cbd61f644e7b9207c52fe50d",
+      "trace_hash": "c58024b272fd670d99aa22cf5affd287ed32bd53686361ca6a6b3711a1ea42c3",
       "policy": "fixed",
       "jobs": 82,
       "completed": 71,
@@ -4373,7 +4373,7 @@
     {
       "family": "overload",
       "seed": 3006,
-      "trace_hash": "90967ccbfdb01a157f23543bf2609e12106a5493cbd61f644e7b9207c52fe50d",
+      "trace_hash": "c58024b272fd670d99aa22cf5affd287ed32bd53686361ca6a6b3711a1ea42c3",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 55,
@@ -4391,7 +4391,7 @@
     {
       "family": "overload",
       "seed": 3006,
-      "trace_hash": "90967ccbfdb01a157f23543bf2609e12106a5493cbd61f644e7b9207c52fe50d",
+      "trace_hash": "c58024b272fd670d99aa22cf5affd287ed32bd53686361ca6a6b3711a1ea42c3",
       "policy": "learned",
       "jobs": 82,
       "completed": 63,
@@ -4409,7 +4409,7 @@
     {
       "family": "overload",
       "seed": 3007,
-      "trace_hash": "4c1400523231753608848a59428353168f377baa00a7954a7c92fa77c074bf32",
+      "trace_hash": "65edbb3b21f78b8c0987175684f65f8141b8187880a93405fb7a1f30ccee5690",
       "policy": "fixed",
       "jobs": 84,
       "completed": 71,
@@ -4427,7 +4427,7 @@
     {
       "family": "overload",
       "seed": 3007,
-      "trace_hash": "4c1400523231753608848a59428353168f377baa00a7954a7c92fa77c074bf32",
+      "trace_hash": "65edbb3b21f78b8c0987175684f65f8141b8187880a93405fb7a1f30ccee5690",
       "policy": "thermostat",
       "jobs": 84,
       "completed": 56,
@@ -4445,7 +4445,7 @@
     {
       "family": "overload",
       "seed": 3007,
-      "trace_hash": "4c1400523231753608848a59428353168f377baa00a7954a7c92fa77c074bf32",
+      "trace_hash": "65edbb3b21f78b8c0987175684f65f8141b8187880a93405fb7a1f30ccee5690",
       "policy": "learned",
       "jobs": 84,
       "completed": 64,
@@ -4463,7 +4463,7 @@
     {
       "family": "overload",
       "seed": 3008,
-      "trace_hash": "bcd2569fd8c2632ccc8eaa22957c59c1abad38c8dfe3929d28b5401a341fee19",
+      "trace_hash": "1d86f87d27714f22735c2df79ad78ee0980fb62d060ed6859baeab493d60fb7a",
       "policy": "fixed",
       "jobs": 81,
       "completed": 71,
@@ -4481,7 +4481,7 @@
     {
       "family": "overload",
       "seed": 3008,
-      "trace_hash": "bcd2569fd8c2632ccc8eaa22957c59c1abad38c8dfe3929d28b5401a341fee19",
+      "trace_hash": "1d86f87d27714f22735c2df79ad78ee0980fb62d060ed6859baeab493d60fb7a",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 56,
@@ -4499,7 +4499,7 @@
     {
       "family": "overload",
       "seed": 3008,
-      "trace_hash": "bcd2569fd8c2632ccc8eaa22957c59c1abad38c8dfe3929d28b5401a341fee19",
+      "trace_hash": "1d86f87d27714f22735c2df79ad78ee0980fb62d060ed6859baeab493d60fb7a",
       "policy": "learned",
       "jobs": 81,
       "completed": 64,
@@ -4517,7 +4517,7 @@
     {
       "family": "overload",
       "seed": 3009,
-      "trace_hash": "58737762331ab2b5aca89d8729fc0ffc7d386873e006d9ea687ce70c8beda903",
+      "trace_hash": "d45c68e93aeb140b520bd8692a592459de526a64c8d49b9ebda08b26f2c3a961",
       "policy": "fixed",
       "jobs": 81,
       "completed": 71,
@@ -4535,7 +4535,7 @@
     {
       "family": "overload",
       "seed": 3009,
-      "trace_hash": "58737762331ab2b5aca89d8729fc0ffc7d386873e006d9ea687ce70c8beda903",
+      "trace_hash": "d45c68e93aeb140b520bd8692a592459de526a64c8d49b9ebda08b26f2c3a961",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 55,
@@ -4553,7 +4553,7 @@
     {
       "family": "overload",
       "seed": 3009,
-      "trace_hash": "58737762331ab2b5aca89d8729fc0ffc7d386873e006d9ea687ce70c8beda903",
+      "trace_hash": "d45c68e93aeb140b520bd8692a592459de526a64c8d49b9ebda08b26f2c3a961",
       "policy": "learned",
       "jobs": 81,
       "completed": 63,
@@ -4571,7 +4571,7 @@
     {
       "family": "overload",
       "seed": 3010,
-      "trace_hash": "f3d65cb5b7c1cf0b699ef9ecfdf62e846ed49838e9a60f47d892310a19c0e1c8",
+      "trace_hash": "69eb05ba6de83038e47cf6f90315327d03906a2ff47e8832078d3e8966da78b4",
       "policy": "fixed",
       "jobs": 81,
       "completed": 71,
@@ -4589,7 +4589,7 @@
     {
       "family": "overload",
       "seed": 3010,
-      "trace_hash": "f3d65cb5b7c1cf0b699ef9ecfdf62e846ed49838e9a60f47d892310a19c0e1c8",
+      "trace_hash": "69eb05ba6de83038e47cf6f90315327d03906a2ff47e8832078d3e8966da78b4",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 55,
@@ -4607,7 +4607,7 @@
     {
       "family": "overload",
       "seed": 3010,
-      "trace_hash": "f3d65cb5b7c1cf0b699ef9ecfdf62e846ed49838e9a60f47d892310a19c0e1c8",
+      "trace_hash": "69eb05ba6de83038e47cf6f90315327d03906a2ff47e8832078d3e8966da78b4",
       "policy": "learned",
       "jobs": 81,
       "completed": 63,
@@ -4625,7 +4625,7 @@
     {
       "family": "overload",
       "seed": 3011,
-      "trace_hash": "5710a3c04fc9eb6f793b59ccccc96d100e54870506b1005c6904c9e66b83a197",
+      "trace_hash": "7f361b7e236d316e2042d010840264a7e8a121755d2b56d61b824339f4c7b6c8",
       "policy": "fixed",
       "jobs": 75,
       "completed": 69,
@@ -4643,7 +4643,7 @@
     {
       "family": "overload",
       "seed": 3011,
-      "trace_hash": "5710a3c04fc9eb6f793b59ccccc96d100e54870506b1005c6904c9e66b83a197",
+      "trace_hash": "7f361b7e236d316e2042d010840264a7e8a121755d2b56d61b824339f4c7b6c8",
       "policy": "thermostat",
       "jobs": 75,
       "completed": 53,
@@ -4661,7 +4661,7 @@
     {
       "family": "overload",
       "seed": 3011,
-      "trace_hash": "5710a3c04fc9eb6f793b59ccccc96d100e54870506b1005c6904c9e66b83a197",
+      "trace_hash": "7f361b7e236d316e2042d010840264a7e8a121755d2b56d61b824339f4c7b6c8",
       "policy": "learned",
       "jobs": 75,
       "completed": 61,
@@ -4679,7 +4679,7 @@
     {
       "family": "overload",
       "seed": 3012,
-      "trace_hash": "30c137f650816469077f05d03bbc5b80a33320d00b91d7b3f4b41e044e268f08",
+      "trace_hash": "0f8c6fa37a69a41298edee7e3d9cda34d14d55dcf8b773def187a697c695d7a3",
       "policy": "fixed",
       "jobs": 77,
       "completed": 71,
@@ -4697,7 +4697,7 @@
     {
       "family": "overload",
       "seed": 3012,
-      "trace_hash": "30c137f650816469077f05d03bbc5b80a33320d00b91d7b3f4b41e044e268f08",
+      "trace_hash": "0f8c6fa37a69a41298edee7e3d9cda34d14d55dcf8b773def187a697c695d7a3",
       "policy": "thermostat",
       "jobs": 77,
       "completed": 55,
@@ -4715,7 +4715,7 @@
     {
       "family": "overload",
       "seed": 3012,
-      "trace_hash": "30c137f650816469077f05d03bbc5b80a33320d00b91d7b3f4b41e044e268f08",
+      "trace_hash": "0f8c6fa37a69a41298edee7e3d9cda34d14d55dcf8b773def187a697c695d7a3",
       "policy": "learned",
       "jobs": 77,
       "completed": 63,
@@ -4733,7 +4733,7 @@
     {
       "family": "overload",
       "seed": 3013,
-      "trace_hash": "8e2baf4061f00217ea0f87b72de0021c11c7e298a9347f4f836fac8319fc652b",
+      "trace_hash": "9fd767db5641985a68e818852b395b2d8bd10b97fbc933ce67ee601e4faac2bd",
       "policy": "fixed",
       "jobs": 85,
       "completed": 72,
@@ -4751,7 +4751,7 @@
     {
       "family": "overload",
       "seed": 3013,
-      "trace_hash": "8e2baf4061f00217ea0f87b72de0021c11c7e298a9347f4f836fac8319fc652b",
+      "trace_hash": "9fd767db5641985a68e818852b395b2d8bd10b97fbc933ce67ee601e4faac2bd",
       "policy": "thermostat",
       "jobs": 85,
       "completed": 55,
@@ -4769,7 +4769,7 @@
     {
       "family": "overload",
       "seed": 3013,
-      "trace_hash": "8e2baf4061f00217ea0f87b72de0021c11c7e298a9347f4f836fac8319fc652b",
+      "trace_hash": "9fd767db5641985a68e818852b395b2d8bd10b97fbc933ce67ee601e4faac2bd",
       "policy": "learned",
       "jobs": 85,
       "completed": 63,
@@ -4787,7 +4787,7 @@
     {
       "family": "overload",
       "seed": 3014,
-      "trace_hash": "726d6e9463d148309628aa048c9fcb722029edc96c953592d33497937130cfd2",
+      "trace_hash": "7e7dca627de14dd223d244bbc1f0f973c96c244fada5622803d57eb61db881b4",
       "policy": "fixed",
       "jobs": 81,
       "completed": 73,
@@ -4805,7 +4805,7 @@
     {
       "family": "overload",
       "seed": 3014,
-      "trace_hash": "726d6e9463d148309628aa048c9fcb722029edc96c953592d33497937130cfd2",
+      "trace_hash": "7e7dca627de14dd223d244bbc1f0f973c96c244fada5622803d57eb61db881b4",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 57,
@@ -4823,7 +4823,7 @@
     {
       "family": "overload",
       "seed": 3014,
-      "trace_hash": "726d6e9463d148309628aa048c9fcb722029edc96c953592d33497937130cfd2",
+      "trace_hash": "7e7dca627de14dd223d244bbc1f0f973c96c244fada5622803d57eb61db881b4",
       "policy": "learned",
       "jobs": 81,
       "completed": 65,
@@ -4841,7 +4841,7 @@
     {
       "family": "overload",
       "seed": 3015,
-      "trace_hash": "de34f657886d751255968092caf407d1d9f1b3242985ab5aed89f88874276082",
+      "trace_hash": "d2e4cbf31c6b1dbc3a543917e4d19e33ff46e3c76f59c36a96db7c4e7d117757",
       "policy": "fixed",
       "jobs": 81,
       "completed": 72,
@@ -4859,7 +4859,7 @@
     {
       "family": "overload",
       "seed": 3015,
-      "trace_hash": "de34f657886d751255968092caf407d1d9f1b3242985ab5aed89f88874276082",
+      "trace_hash": "d2e4cbf31c6b1dbc3a543917e4d19e33ff46e3c76f59c36a96db7c4e7d117757",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 57,
@@ -4877,7 +4877,7 @@
     {
       "family": "overload",
       "seed": 3015,
-      "trace_hash": "de34f657886d751255968092caf407d1d9f1b3242985ab5aed89f88874276082",
+      "trace_hash": "d2e4cbf31c6b1dbc3a543917e4d19e33ff46e3c76f59c36a96db7c4e7d117757",
       "policy": "learned",
       "jobs": 81,
       "completed": 65,
@@ -4895,7 +4895,7 @@
     {
       "family": "overload",
       "seed": 3016,
-      "trace_hash": "6cc29f23d12d42e1d74426df2dccdc34a0cd7ce0bfcbd63c993161dc390d76c8",
+      "trace_hash": "cfe24bd2f8df7ff7a7f99180344dd2ee82c6c298f356fc510c1a592017990d28",
       "policy": "fixed",
       "jobs": 78,
       "completed": 71,
@@ -4913,7 +4913,7 @@
     {
       "family": "overload",
       "seed": 3016,
-      "trace_hash": "6cc29f23d12d42e1d74426df2dccdc34a0cd7ce0bfcbd63c993161dc390d76c8",
+      "trace_hash": "cfe24bd2f8df7ff7a7f99180344dd2ee82c6c298f356fc510c1a592017990d28",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 56,
@@ -4931,7 +4931,7 @@
     {
       "family": "overload",
       "seed": 3016,
-      "trace_hash": "6cc29f23d12d42e1d74426df2dccdc34a0cd7ce0bfcbd63c993161dc390d76c8",
+      "trace_hash": "cfe24bd2f8df7ff7a7f99180344dd2ee82c6c298f356fc510c1a592017990d28",
       "policy": "learned",
       "jobs": 78,
       "completed": 63,
@@ -4949,7 +4949,7 @@
     {
       "family": "overload",
       "seed": 3017,
-      "trace_hash": "37d2ecd08bdfb487f8f549c0e77f4533460efa2421303f8242bcd31dd151f469",
+      "trace_hash": "e908be7903a1e12b764d71a07d06ea6faa839b85d04e79819375f010e5bd8369",
       "policy": "fixed",
       "jobs": 78,
       "completed": 70,
@@ -4967,7 +4967,7 @@
     {
       "family": "overload",
       "seed": 3017,
-      "trace_hash": "37d2ecd08bdfb487f8f549c0e77f4533460efa2421303f8242bcd31dd151f469",
+      "trace_hash": "e908be7903a1e12b764d71a07d06ea6faa839b85d04e79819375f010e5bd8369",
       "policy": "thermostat",
       "jobs": 78,
       "completed": 54,
@@ -4985,7 +4985,7 @@
     {
       "family": "overload",
       "seed": 3017,
-      "trace_hash": "37d2ecd08bdfb487f8f549c0e77f4533460efa2421303f8242bcd31dd151f469",
+      "trace_hash": "e908be7903a1e12b764d71a07d06ea6faa839b85d04e79819375f010e5bd8369",
       "policy": "learned",
       "jobs": 78,
       "completed": 62,
@@ -5003,7 +5003,7 @@
     {
       "family": "overload",
       "seed": 3018,
-      "trace_hash": "ab4152fccd5942f26eb7eed835f807698efa3bb4eb1f1573a39e6721cf1a83df",
+      "trace_hash": "a58db4e3be1495b22cf7146f663a3d2a8837e682571a2746e1e3e030cbbd21c2",
       "policy": "fixed",
       "jobs": 86,
       "completed": 71,
@@ -5021,7 +5021,7 @@
     {
       "family": "overload",
       "seed": 3018,
-      "trace_hash": "ab4152fccd5942f26eb7eed835f807698efa3bb4eb1f1573a39e6721cf1a83df",
+      "trace_hash": "a58db4e3be1495b22cf7146f663a3d2a8837e682571a2746e1e3e030cbbd21c2",
       "policy": "thermostat",
       "jobs": 86,
       "completed": 55,
@@ -5039,7 +5039,7 @@
     {
       "family": "overload",
       "seed": 3018,
-      "trace_hash": "ab4152fccd5942f26eb7eed835f807698efa3bb4eb1f1573a39e6721cf1a83df",
+      "trace_hash": "a58db4e3be1495b22cf7146f663a3d2a8837e682571a2746e1e3e030cbbd21c2",
       "policy": "learned",
       "jobs": 86,
       "completed": 64,
@@ -5057,7 +5057,7 @@
     {
       "family": "overload",
       "seed": 3019,
-      "trace_hash": "11a0d262b0c7ec27e8ef69b5d3486936a6bace59aaadf647d15707cd437d649e",
+      "trace_hash": "bfa98f8c4e7113b78b86f165bd3a0a7869c36e92da815918d32ae15ceb7fecf6",
       "policy": "fixed",
       "jobs": 81,
       "completed": 70,
@@ -5075,7 +5075,7 @@
     {
       "family": "overload",
       "seed": 3019,
-      "trace_hash": "11a0d262b0c7ec27e8ef69b5d3486936a6bace59aaadf647d15707cd437d649e",
+      "trace_hash": "bfa98f8c4e7113b78b86f165bd3a0a7869c36e92da815918d32ae15ceb7fecf6",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 55,
@@ -5093,7 +5093,7 @@
     {
       "family": "overload",
       "seed": 3019,
-      "trace_hash": "11a0d262b0c7ec27e8ef69b5d3486936a6bace59aaadf647d15707cd437d649e",
+      "trace_hash": "bfa98f8c4e7113b78b86f165bd3a0a7869c36e92da815918d32ae15ceb7fecf6",
       "policy": "learned",
       "jobs": 81,
       "completed": 63,
@@ -5111,7 +5111,7 @@
     {
       "family": "overload",
       "seed": 3020,
-      "trace_hash": "78470871d7e1b3aad7dbb4960c7fbbbfb523f0e160b9f5886af77ef317e85760",
+      "trace_hash": "41fd40e166d3eb3fdebb1b36f2f63b4cd75b6c6142cc9ceacb14104d8415d236",
       "policy": "fixed",
       "jobs": 86,
       "completed": 71,
@@ -5129,7 +5129,7 @@
     {
       "family": "overload",
       "seed": 3020,
-      "trace_hash": "78470871d7e1b3aad7dbb4960c7fbbbfb523f0e160b9f5886af77ef317e85760",
+      "trace_hash": "41fd40e166d3eb3fdebb1b36f2f63b4cd75b6c6142cc9ceacb14104d8415d236",
       "policy": "thermostat",
       "jobs": 86,
       "completed": 55,
@@ -5147,7 +5147,7 @@
     {
       "family": "overload",
       "seed": 3020,
-      "trace_hash": "78470871d7e1b3aad7dbb4960c7fbbbfb523f0e160b9f5886af77ef317e85760",
+      "trace_hash": "41fd40e166d3eb3fdebb1b36f2f63b4cd75b6c6142cc9ceacb14104d8415d236",
       "policy": "learned",
       "jobs": 86,
       "completed": 64,
@@ -5165,7 +5165,7 @@
     {
       "family": "overload",
       "seed": 3021,
-      "trace_hash": "4fd888a7cc8fb3b3722d44ccac3847ef3a3ca54f1fb2ab1f8bf7bf2903840a6b",
+      "trace_hash": "80379c51e4e6b3e7e419962dd7216a8fbaaf59218ab713886ef9fe77f37355c1",
       "policy": "fixed",
       "jobs": 82,
       "completed": 71,
@@ -5183,7 +5183,7 @@
     {
       "family": "overload",
       "seed": 3021,
-      "trace_hash": "4fd888a7cc8fb3b3722d44ccac3847ef3a3ca54f1fb2ab1f8bf7bf2903840a6b",
+      "trace_hash": "80379c51e4e6b3e7e419962dd7216a8fbaaf59218ab713886ef9fe77f37355c1",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 56,
@@ -5201,7 +5201,7 @@
     {
       "family": "overload",
       "seed": 3021,
-      "trace_hash": "4fd888a7cc8fb3b3722d44ccac3847ef3a3ca54f1fb2ab1f8bf7bf2903840a6b",
+      "trace_hash": "80379c51e4e6b3e7e419962dd7216a8fbaaf59218ab713886ef9fe77f37355c1",
       "policy": "learned",
       "jobs": 82,
       "completed": 63,
@@ -5219,7 +5219,7 @@
     {
       "family": "overload",
       "seed": 3022,
-      "trace_hash": "4554f250feaa3d0a5a8b8e871352de4bedbb14c56ae1b2c123c7afef3e35e91a",
+      "trace_hash": "767f38552dbd74435008e2330967860f6f3a7afeffb6ce944f4598a63314e41e",
       "policy": "fixed",
       "jobs": 77,
       "completed": 72,
@@ -5237,7 +5237,7 @@
     {
       "family": "overload",
       "seed": 3022,
-      "trace_hash": "4554f250feaa3d0a5a8b8e871352de4bedbb14c56ae1b2c123c7afef3e35e91a",
+      "trace_hash": "767f38552dbd74435008e2330967860f6f3a7afeffb6ce944f4598a63314e41e",
       "policy": "thermostat",
       "jobs": 77,
       "completed": 56,
@@ -5255,7 +5255,7 @@
     {
       "family": "overload",
       "seed": 3022,
-      "trace_hash": "4554f250feaa3d0a5a8b8e871352de4bedbb14c56ae1b2c123c7afef3e35e91a",
+      "trace_hash": "767f38552dbd74435008e2330967860f6f3a7afeffb6ce944f4598a63314e41e",
       "policy": "learned",
       "jobs": 77,
       "completed": 64,
@@ -5273,7 +5273,7 @@
     {
       "family": "overload",
       "seed": 3023,
-      "trace_hash": "0cacb9b4fea82551677f12f0f25db36a3fe733b7cd63f08fc038838a57db96c7",
+      "trace_hash": "d0928a81e850d130b7cee1c499b414409de10e4cc1dabd714f3a116d9de87c83",
       "policy": "fixed",
       "jobs": 81,
       "completed": 73,
@@ -5291,7 +5291,7 @@
     {
       "family": "overload",
       "seed": 3023,
-      "trace_hash": "0cacb9b4fea82551677f12f0f25db36a3fe733b7cd63f08fc038838a57db96c7",
+      "trace_hash": "d0928a81e850d130b7cee1c499b414409de10e4cc1dabd714f3a116d9de87c83",
       "policy": "thermostat",
       "jobs": 81,
       "completed": 56,
@@ -5309,7 +5309,7 @@
     {
       "family": "overload",
       "seed": 3023,
-      "trace_hash": "0cacb9b4fea82551677f12f0f25db36a3fe733b7cd63f08fc038838a57db96c7",
+      "trace_hash": "d0928a81e850d130b7cee1c499b414409de10e4cc1dabd714f3a116d9de87c83",
       "policy": "learned",
       "jobs": 81,
       "completed": 64,
@@ -5327,7 +5327,7 @@
     {
       "family": "overload",
       "seed": 3024,
-      "trace_hash": "bced5bff3e53b9e19adc8c0f3285a2cd4012e01dec5a3b07dcefb2e7b94d0800",
+      "trace_hash": "837f36e85e75b94c634f51d304b69dcec6fade855e36b04747db3715e6cab31d",
       "policy": "fixed",
       "jobs": 82,
       "completed": 72,
@@ -5345,7 +5345,7 @@
     {
       "family": "overload",
       "seed": 3024,
-      "trace_hash": "bced5bff3e53b9e19adc8c0f3285a2cd4012e01dec5a3b07dcefb2e7b94d0800",
+      "trace_hash": "837f36e85e75b94c634f51d304b69dcec6fade855e36b04747db3715e6cab31d",
       "policy": "thermostat",
       "jobs": 82,
       "completed": 56,
@@ -5363,7 +5363,7 @@
     {
       "family": "overload",
       "seed": 3024,
-      "trace_hash": "bced5bff3e53b9e19adc8c0f3285a2cd4012e01dec5a3b07dcefb2e7b94d0800",
+      "trace_hash": "837f36e85e75b94c634f51d304b69dcec6fade855e36b04747db3715e6cab31d",
       "policy": "learned",
       "jobs": 82,
       "completed": 64,

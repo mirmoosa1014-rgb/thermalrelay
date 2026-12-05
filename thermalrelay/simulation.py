@@ -24,7 +24,10 @@ class Trace:
     capacitance:float
     @property
     def digest(self):
-        return hashlib.sha256(json.dumps(dict(jobs=[j.__dict__ for j in self.jobs],ambient=self.ambient,noise=self.noise,resistance=self.resistance,capacitance=self.capacitance),sort_keys=True).encode()).hexdigest()
+        # libm implementations can differ in the final bits of Gaussian samples.
+        # Hash at a declared 12-decimal precision, far below modeled sensor noise.
+        payload=dict(jobs=[{k:round(v,12) for k,v in j.__dict__.items()} for j in self.jobs],ambient=[round(v,12) for v in self.ambient],noise=[round(v,12) for v in self.noise],resistance=round(self.resistance,12),capacitance=round(self.capacitance,12))
+        return hashlib.sha256(json.dumps(payload,sort_keys=True).encode()).hexdigest()
 
 def make_trace(seed=3001,family='clustered'):
     integer(seed,0,100000,'seed')
