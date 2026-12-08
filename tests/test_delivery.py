@@ -1,4 +1,4 @@
-import json,threading,unittest,urllib.request,urllib.error
+import json,threading,unittest,urllib.request,urllib.error,socket
 from pathlib import Path
 from thermalrelay.server import create_server
 from thermalrelay.model import load
@@ -57,3 +57,12 @@ class API(unittest.TestCase):
     def test_no_path_traversal(self):
         with self.assertRaises(urllib.error.HTTPError) as result:urllib.request.urlopen(self.url+'/../thermalrelay/server.py')
         self.assertEqual(result.exception.code,404);result.exception.close()
+
+    def test_ambiguous_request_framing(self):
+        for framing in ['Content-Length: 2\r\nContent-Length: 99', 'Content-Length: 2\r\nTransfer-Encoding: chunked']:
+            with socket.create_connection(('127.0.0.1',self.server.server_port),timeout=2) as sock:
+                request=f'POST /api/run HTTP/1.0\r\nOrigin: {self.url}\r\nContent-Type: application/json\r\n{framing}\r\n\r\n{{}}'
+                sock.sendall(request.encode())
+                response=sock.recv(4096)
+                self.assertIn(b'400 Bad Request',response.split(b'\r\n')[0])
+        self.assertEqual(self.request(dict(seed=3001,family='clustered'))[0],200)

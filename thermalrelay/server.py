@@ -27,6 +27,8 @@ def create_server(port=8769):
             allowed={f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'}
             if self.headers.get('Origin') not in allowed:return self.reply(403,{'error':'Local same-origin requests only'})
             if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.reply(415,{'error':'Expected application/json'})
+            if self.headers.get_all('Transfer-Encoding') or len(self.headers.get_all('Content-Length',[]))!=1:
+                return self.reply(400,{'error':'Expected one Content-Length and no Transfer-Encoding'})
             try:length=int(self.headers.get('Content-Length','0'))
             except ValueError:return self.reply(400,{'error':'Invalid content length'})
             if not 1<=length<=1024:return self.reply(413,{'error':'Request must be 1–1024 bytes'})
