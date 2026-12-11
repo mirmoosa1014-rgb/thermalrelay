@@ -28,6 +28,14 @@ class ModelTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate(m)
         m=fit([1001]);m['beta']=float('nan')
         with self.assertRaises(ValueError):validate(m)
+    def test_seed_iterator_preserves_training_provenance(self):
+        seeds=[1001,1002,1003]
+        expected=fit(seeds)
+        actual=fit(iter(seeds))
+        self.assertEqual(actual,expected)
+        self.assertEqual(actual['train_seeds'],seeds)
+        self.assertEqual(actual['rows'],480*len(seeds))
+
     def test_deterministic_training(self):self.assertEqual(fit([1,2]),fit([1,2]))
 
 class ReplayTests(unittest.TestCase):

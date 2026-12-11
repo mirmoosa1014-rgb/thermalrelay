@@ -14,6 +14,7 @@ def samples(seed,resistance=1.3,capacitance=10.):
     return rows
 
 def fit(seeds):
+    seeds=list(seeds)
     rows=[r for seed in seeds for r in samples(seed)]
     xx=sum(x*x for x,p,y in rows);xp=sum(x*p for x,p,y in rows);pp=sum(p*p for x,p,y in rows)
     xy=sum(x*y for x,p,y in rows);py=sum(p*y for x,p,y in rows);det=xx*pp-xp*xp
